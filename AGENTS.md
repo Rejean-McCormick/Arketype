@@ -1,5 +1,12 @@
 # Arketype — contributor and agent guidance
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Multilingual production — resume first (2026-11-28)
+
+Read the [dated production resume guide](docs/ai/REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) **before any language or article work**. It records the native entry points, Spek registry-first workflow, Agriculture FR/EN private evidence and remaining gaps. Older status notes are historical; current owner contracts prevail. Reuse before developing; verify the actual gap. No automatic admission, activation or publication.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 Arketype is a **non-normative design library**. It is not a new Kristal Framework, an authority over existing states, or an operational system.
 
 - Preserve legacy Local Authoring Kit 3.2.4 **inside all 19 historical templates** and stable technical identifiers. New v11-ready workspaces opt in to separately bundled Authoring Kit 4.0.0-draft.3.

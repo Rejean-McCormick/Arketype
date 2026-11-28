@@ -1,6 +1,13 @@
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — Arketype
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Multilingual production — resume first (2026-11-28)
+
+Read the [dated production resume guide](REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) **before any language or article work**. It records the native entry points, Spek registry-first workflow, Agriculture FR/EN private evidence and remaining gaps. Older status notes are historical; current owner contracts prevail. Reuse before developing; verify the actual gap. No automatic admission, activation or publication.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 **Rôle observé :** Bibliothèque descriptive d'archétypes et gabarits visuels pour les espaces de travail Kristal.
 
 **Autorité :** La classification est descriptive, non normative; aucune catégorie ne confère d'autorité sémantique.
