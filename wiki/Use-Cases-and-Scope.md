@@ -3,8 +3,8 @@
 Arketype 1.6.0 continues to treat the **structure**, **usage**, **domain**, **integration** and **authority/data constraints** of a Kristal as independent dimensions. A profile expresses design expectations, not proof of realized capabilities.
 
 - The 19 archetypes describe possible native structures. They are not domain standards.
-- The 21 profiles describe intended activities, expected inputs, outputs and review questions.
-- The 23 recipes suggest noncanonical assembly relationships with unresolved semantic owners and references.
+- The 23 profiles describe intended activities, expected inputs, outputs and review questions.
+- The 25 recipes suggest noncanonical assembly relationships with unresolved semantic owners and references.
 - Scope guidance is a *draft* reviewed by an owner before any Kristal workspace mutation.
 
 ## Local CLI

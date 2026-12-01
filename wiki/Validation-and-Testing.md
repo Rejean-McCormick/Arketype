@@ -25,7 +25,7 @@ The source repository's GitHub Actions workflow can run unit tests and local wor
 ## What checks cover
 
 - The **19** archetypes, source slugs, families, identities and neutral workspaces.
-- The **23** `design_only` recipes, **21** profiles and **40** situated diagrams.
+- The **25** `design_only` recipes, **23** profiles and **42** situated diagrams (including the unreleased LattiK extension; see [[LattiK-Navigation]]).
 - Distinct `state_ref` values and no claims of populated canonical domain truth.
 - The **expected** 19 historical v9 receipts (missing in the supplied code snapshot).
 - Correct separation of deposition and casefile forms (the supplied snapshot still contains an extra deposition form under `dossier-suivi`).

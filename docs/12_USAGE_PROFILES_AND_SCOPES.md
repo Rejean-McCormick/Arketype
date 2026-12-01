@@ -41,3 +41,7 @@ The inventory `inventaires/cas-reels-usage.json` names sources and paths examine
 ## Extension rules
 
 A new special-purpose use does **not** automatically require a new structural ARK type. Add a profile first, with primary/supporting references, a design-only assembly, expected evidence and status `not_evaluated`. Only add a new structural archetype if the existing nineteen cannot express its native architecture.
+
+## LattiK navigation
+
+PRF-23 `navigation-cristalline` is a cross-domain profile for recursively referenced maps. See [LattiK navigation](18_LATTIK_NAVIGATION.md). No new structural type or runtime contract is registered.

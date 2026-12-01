@@ -1962,6 +1962,127 @@
       },
       "profile_status": "design_guidance_only",
       "source_basis": "user_goal_and_arketype_1.6.0_snapshot_review"
+    },
+    {
+      "id": "PRF-23",
+      "slug": "navigation-cristalline",
+      "name": "LattiK — Crystalline Navigation",
+      "primary_archetype": "federation-topologie",
+      "supporting_archetypes": [
+        "carte-jalons-preuves",
+        "modele-multiplexe",
+        "taxonomie-classification"
+      ],
+      "usage_family": "navigation",
+      "domain": "cross-domain",
+      "integration_targets": [
+        "LattiK",
+        "EncyKlopedia",
+        "Kompiler",
+        "Konstellation"
+      ],
+      "coverage_checks": [
+        {
+          "id": "chk-01",
+          "label": "Pinned references and versions",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-02",
+          "label": "Separation of navigation, proof and canon",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-03",
+          "label": "Explicit coverage and unavailable targets",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-04",
+          "label": "Recursive maps, bounded traversal and cycle handling",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-05",
+          "label": "Preserved facets and variants",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-06",
+          "label": "Traceable derivation and reproducible source snapshot",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-07",
+          "label": "Measured navigation cost and loss against the uncompressed graph",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        }
+      ],
+      "scope_guidance": {
+        "purpose": "Navigate landmarks and maps of maps without absorbing the contents of referenced states.",
+        "include_candidates": [
+          "anchors",
+          "territories",
+          "landmarks",
+          "typed corridors",
+          "version-pinned submap references",
+          "facets",
+          "coverage",
+          "traversal budgets",
+          "derivation provenance"
+        ],
+        "exclude_candidates": [
+          "assertions inferred from shortcuts",
+          "automatic admission",
+          "ownership of child states",
+          "semantic identity inferred from lexical similarity",
+          "unbounded traversal",
+          "automatic operational or publication authority"
+        ],
+        "operational_authority": "external_required",
+        "unverified_by_default": true
+      },
+      "profile_status": "design_guidance_only",
+      "summary": "Navigate massive knowledge networks through sparse landmarks, corridors, overlapping territories and recursively referenced maps, without absorbing the referenced knowledge.",
+      "visual_pattern": "network",
+      "secondary_patterns": [
+        "hub",
+        "multilayer"
+      ],
+      "assemblage_reference": "navigation-cristalline",
+      "situational_schema": "A scoped map references independently owned submaps and knowledge states; typed corridors and facets provide bounded navigation, with explicit coverage and unavailable targets.",
+      "use_cases": [
+        "encyclopedic source mapping before enrichment",
+        "federated Kristal navigation",
+        "bounded AI context discovery"
+      ],
+      "inputs": [
+        "version-pinned source and Kristal references",
+        "typed relations with provenance",
+        "scope and facet definitions",
+        "coverage and traversal budgets"
+      ],
+      "outputs": [
+        "derived navigation map",
+        "candidate landmarks and corridors",
+        "recursive submap references",
+        "coverage and gap report"
+      ],
+      "boundaries": [
+        "Navigation edges are not evidence or proof of semantic entailment",
+        "Computed communities are not canonical classifications",
+        "No absorption of child states or automatic admission",
+        "Missing or inaccessible material is not evidence of absence",
+        "No identity allocation, access, publication or activation authority",
+        "Bounded traversal must detect cycles and report truncation"
+      ]
     }
   ],
   "language": "en"

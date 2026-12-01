@@ -1,0 +1,36 @@
+{
+  "format": "arketype.structural-archetype-proposal/0.1-non-normatif",
+  "candidate_id": "ARK-20",
+  "candidate_slug": "reseau-cristallin",
+  "name": "Crystalline Navigation Network",
+  "status": "proposal_not_registered",
+  "current_profile": "PRF-23",
+  "primary_reference": "federation-topologie",
+  "supporting_references": [
+    "carte-jalons-preuves",
+    "modele-multiplexe",
+    "taxonomie-classification"
+  ],
+  "native_kind_candidate": "graphe_navigation_recursif_multifacette",
+  "primitives": [
+    "scoped map",
+    "territory",
+    "landmark",
+    "typed corridor",
+    "pinned submap reference",
+    "facet",
+    "coverage",
+    "traversal budget",
+    "derivation provenance"
+  ],
+  "differentiator": "Recursive, budgeted, sparse navigation over independently owned states with overlapping semantic regions and explicit coverage.",
+  "admission_gate": [
+    "Demonstrate on real LattiK workloads that the existing profile and assembly cannot adequately express or instantiate the structural responsibilities.",
+    "Owner reviews native boundaries, independent template identity and noncanonical contracts.",
+    "Create a new neutral template with the authorized kit; verify check and build receipts; update catalogue, structural observer, diagrams, docs, tests and generated views together."
+  ],
+  "canonical_claims": false,
+  "semantic_identity_allocated": false,
+  "publication_authorized": false,
+  "activation_authorized": false
+}

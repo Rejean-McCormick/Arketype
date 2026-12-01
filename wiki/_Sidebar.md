@@ -27,3 +27,5 @@
 
 - [v1.6 Wiki Update Notes](Update-Notes-v1-6)
 - [v1.5 Notes (Historical)](Update-Notes-v1-5)
+
+- [LattiK Navigation](LattiK-Navigation)

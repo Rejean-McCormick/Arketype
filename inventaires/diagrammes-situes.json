@@ -2290,6 +2290,87 @@
           "to": "p"
         }
       ]
+    },
+    {
+      "kind": "profile",
+      "slug": "navigation-cristalline",
+      "pattern": "network",
+      "status": "illustration_non_canonique",
+      "caption": "A map of maps points to scoped submaps and landmarks. Corridor links guide exploration; referenced states retain ownership. Coverage and traversal limits remain explicit.",
+      "nodes": [
+        {
+          "id": "root",
+          "label": "Map of maps",
+          "x": 330,
+          "y": 30
+        },
+        {
+          "id": "a",
+          "label": "Territory A",
+          "x": 155,
+          "y": 110
+        },
+        {
+          "id": "b",
+          "label": "Territory B",
+          "x": 505,
+          "y": 110
+        },
+        {
+          "id": "h",
+          "label": "Shared landmark",
+          "x": 330,
+          "y": 110
+        },
+        {
+          "id": "s",
+          "label": "Pinned submap A",
+          "x": 155,
+          "y": 205
+        },
+        {
+          "id": "t",
+          "label": "Pinned submap B",
+          "x": 505,
+          "y": 205
+        },
+        {
+          "id": "c",
+          "label": "Coverage / limits",
+          "x": 330,
+          "y": 205
+        }
+      ],
+      "edges": [
+        {
+          "from": "root",
+          "to": "a"
+        },
+        {
+          "from": "root",
+          "to": "b"
+        },
+        {
+          "from": "a",
+          "to": "h"
+        },
+        {
+          "from": "h",
+          "to": "b"
+        },
+        {
+          "from": "a",
+          "to": "s"
+        },
+        {
+          "from": "b",
+          "to": "t"
+        },
+        {
+          "from": "root",
+          "to": "c"
+        }
+      ]
     }
   ],
   "language": "en"

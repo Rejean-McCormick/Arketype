@@ -1,6 +1,6 @@
 # Offline visual catalogue
 
-The offline catalogue is a generated projection of Arketype 1.6.0 inventories: **19 archetypes**, **21 use-case profiles**, **23 composition recipes**, **10 visual patterns** and **40 situated diagrams**. Its visual illustrations are noncanonical.
+The offline catalogue is a generated projection of Arketype 1.6.0 inventories: **19 archetypes**, **23 use-case profiles**, **25 composition recipes**, **10 visual patterns** and **42 situated diagrams**. Its visual illustrations are noncanonical.
 
 ```bash
 python arketype.py build-html

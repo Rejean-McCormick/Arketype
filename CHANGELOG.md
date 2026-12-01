@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — LattiK navigation extension (2026-11-30)
+
+- Registered PRF-23 and `navigation-cristalline` recipe, situated diagram, usage taxonomy and metadata recognition.
+- Documented recursive navigation boundaries and candidate ARK-20 without registering a new structural archetype.
+- Preserved the nineteen historical templates, identity references, kit versions and declared 1.6.0 baseline.
+
 ## 1.6.0 — 2026-10-17
 
 - Repaired packaging: 19 deterministic Kit 3.2.4 receipts, correct casefile/deposition form separation, user-approved SVG logo and derived PNG for the desktop interface.

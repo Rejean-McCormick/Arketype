@@ -1,0 +1,32 @@
+{
+  "format": "arketype.assembly-recipe/1.0-non-normatif",
+  "id": "navigation-cristalline",
+  "title": "LattiK — Crystalline Navigation",
+  "primary_archetype": "federation-topologie",
+  "components": [
+    {
+      "archetype": "carte-jalons-preuves",
+      "relation": "projection_derivee",
+      "status": "unresolved",
+      "design_note": "Reuse landmarks and summary edges without importing proof authority."
+    },
+    {
+      "archetype": "modele-multiplexe",
+      "relation": "couche_candidate",
+      "status": "unresolved",
+      "design_note": "Preserve distinct typed relationships by facet."
+    },
+    {
+      "archetype": "taxonomie-classification",
+      "relation": "reference_externe",
+      "status": "unresolved",
+      "design_note": "Keep declared classifications distinct from computed communities."
+    }
+  ],
+  "composition_status": "design_only",
+  "logical_contract": "to_define",
+  "source_references": "to_pin_on_real_instance",
+  "authoritative_ownership": "to_decide",
+  "publication_authorization": false,
+  "guidance": "Keep source maps separate from admitted Kristal maps. Pin versions, preserve facets, report coverage, detect cycles and stop at explicit traversal budgets."
+}

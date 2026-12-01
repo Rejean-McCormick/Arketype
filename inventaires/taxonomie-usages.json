@@ -16,6 +16,7 @@
         "learning",
         "modeling",
         "monitoring",
+        "navigation",
         "orchestration",
         "procedures",
         "research"
@@ -42,9 +43,13 @@
     "integrations": {
       "values": [
         "Ekole",
+        "EncyKlopedia",
         "Formulator",
         "HR system",
+        "Kompiler",
+        "Konstellation",
         "LMS",
+        "LattiK",
         "MathKristal",
         "MediKristal",
         "Moodle",

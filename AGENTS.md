@@ -38,3 +38,7 @@ Arketype is a **non-normative design library**. It is not a new Kristal Framewor
 - diK completeness reports are **read only**. A non-normalized legacy Kristal cannot claim full KQ/KP coverage; crosswalk or lexical similarity is never proof of exact identity.
 - Legacy templates, their state references, and v9 commitments are preserved. Do not rewrite frozen source states to migrate them.
 - The user supplied the original approved SVG logo; bundled `assets/logo-k.svg` is the exact user-supplied approved logo; `assets/logo-k-ui.png` is rendered from that SVG. Preserve the original asset bytes.
+
+## LattiK extension
+
+Read `docs/18_LATTIK_NAVIGATION.md` before editing navigation designs. PRF-23 is descriptive; ARK-20 is not in the active catalogue. Preserve pinned references, coverage, facets, independent ownership and bounded traversal. Do not promote navigation shortcuts to assertions or infer proof, semantic equivalence, publication or access from the profile.

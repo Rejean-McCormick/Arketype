@@ -1,6 +1,6 @@
 # Use-Case Profiles
 
-Arketype includes **22 situated profiles**. Each links a primary archetype to optional supporting forms and a design-only assembly. Their examples below are fictitious and explain structure; they are not sample canonical domain records.
+Arketype includes **23 situated profiles**. Each links a primary archetype to optional supporting forms and a design-only assembly. Their examples below are fictitious and explain structure; they are not sample canonical domain records.
 
 | Profile | Usage · domain | Primary archetype | Assembly |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ Arketype includes **22 situated profiles**. Each links a primary archetype to op
 | `referentiel-polyusage` — Multi-Purpose Semantic Reference | knowledge · cross-domain | `referentiel-semantique` | `ekole-multiusage` |
 | `temoignages-enquete` — Attributed Testimony and Inquiry | evidence · civic | `deposition-temoignage` | `dossier-depositions` |
 | `situation-pedagogique-orchestrable` — Orchestrable Learning Situation | learning · education | `composition-hybride` | `situation-pedagogique-orchestrable` |
+| `navigation-cristalline` — LattiK — Crystalline Navigation | navigation · cross-domain | `federation-topologie` | `navigation-cristalline` |
 
 ## System Troubleshooting
 
@@ -149,3 +150,7 @@ The profiles above have machine-readable evidence questions (`coverage_checks`),
 Preview one: `python arketype.py profile troubleshooting-systeme`. Create an instance only if its primary archetype fits your own domain needs; the recipe does not automatically instantiate all supporting states or resolve their ownership.
 
 **See also:** [Composition Recipes](Composition-Recipes) · [Archetype Catalog](Archetype-Catalog) · [Security and Boundaries](Security-and-Boundaries).
+
+## LattiK — Crystalline Navigation
+
+A map of maps points to scoped submaps and landmarks; typed corridors and facets guide bounded traversal. Source maps and maps of admitted Kristals remain distinct. The profile is design guidance, not proof, semantic identity, publication or activation. See [LattiK Navigation](LattiK-Navigation).

@@ -5,7 +5,7 @@ Arketype 1.6.0 declares a single Windows desktop entrypoint: **`Lancer_Arketype.
 ## Four screens, three workflows
 
 - **Home:** a clear starting screen, with links to the three work areas.
-- **Catalogue:** a searchable list of all 19 archetypes and 21 use-case profiles, with family/pattern filters. Select an entry to inspect its description; choose **Use selected archetype** to prefill the creation form. **Open full visual catalogue** opens the included HTML with its situated diagrams.
+- **Catalogue:** a searchable list of all 19 archetypes and 23 use-case profiles, with family/pattern filters. Select an entry to inspect its description; choose **Use selected archetype** to prefill the creation form. **Open full visual catalogue** opens the included HTML with its situated diagrams.
 - **Create Kristal:** human-readable archetype names, relevant design-only assemblies, slug, title and parent directory; **Preview** checks the intended plan without writing; **Create Kristal** creates a neutral local workspace with its own identity; the v11-ready authoring option, if selected, does not enable strict v11 automatically.
 - **Developer Ops:** a local console for approved Arketype CLI and test commands, with output logs and a command history. It does not offer an arbitrary operating-system shell.
 

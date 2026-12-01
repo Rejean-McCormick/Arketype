@@ -15,6 +15,7 @@ WORKSPACE_LIMIT = 60
 
 # Hints are profile-specific affordances, never proof or a mandatory Kristal type.
 HINTS = {
+ 'navigation-cristalline': {'tokens':['lattik','crystalline navigation','navigation cristalline'],'paths':['design/lattik-navigation.json','lattik/navigation-manifest.json']},
  'troubleshooting-systeme': {'tokens':['troubleshoot','failure analysis','support technique'],'paths':['diagnostic/']},
  'environnement-protocolaire': {'tokens':['protocol','sop','procédure'],'paths':['procedures/']},
  'taxonomie-nature': {'tokens':['taxonom','fauna','flora'],'paths':['taxonomies/']},

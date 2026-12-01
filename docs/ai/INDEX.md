@@ -47,3 +47,7 @@ Read the [dated production resume guide](REPRISE_PRODUCTION_MULTILINGUE_2026-11-
 
 - [`AI_CONTEXT.md`](AI_CONTEXT.md) — workflow et frontières de confiance propres au dépôt.
 - `PROFIL_INGENIERIE.md` — facultatif, mesuré par RepoSurveyor sur le checkout local avec confirmation.
+
+## LattiK
+
+Read [`docs/18_LATTIK_NAVIGATION.md`](../18_LATTIK_NAVIGATION.md) for PRF-23 and the separate ARK-20 proposal.
