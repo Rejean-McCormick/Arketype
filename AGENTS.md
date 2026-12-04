@@ -42,3 +42,8 @@ Arketype is a **non-normative design library**. It is not a new Kristal Framewor
 ## LattiK extension
 
 Read `docs/18_LATTIK_NAVIGATION.md` before editing navigation designs. PRF-23 is descriptive; ARK-20 is not in the active catalogue. Preserve pinned references, coverage, facets, independent ownership and bounded traversal. Do not promote navigation shortcuts to assertions or infer proof, semantic equivalence, publication or access from the profile.
+
+
+<!-- c3-foundations-final-20261204 -->
+## C3 foundation handoff
+Read `docs/ai/C3_FOUNDATIONS_HANDOFF.md` before cross-component changes. The canonical ecosystem constitution is in Kristal Framework `docs/ai/KRISTAL_ECOSYSTEM_AI_INSTRUCTIONS.md`. Owner adoption and native version-specific contracts remain authoritative. Conversation numbers are not historical software trust-gate names.
