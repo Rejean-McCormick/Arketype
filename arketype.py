@@ -230,6 +230,10 @@ def create(type_slug: str, slug: str, title: str, parent: str | Path,
             f.write(f'\n## Local instance\n\n- Title: **{title.strip()}**\n- Slug : `{slug}`\n- Initial state: `{ws["state_ref"]}`\n- Contracts and assertions: **not yet defined**.\n')
         if use_profile:
             (working/'design'/'scope-guidance.json').write_text(json.dumps(scope_guidance(use_profile),ensure_ascii=False,indent=2)+'\n','utf8')
+        if usage_profile == 'kristal-ekoh':
+            contract = ROOT / 'contracts' / 'kristal-ekoh'
+            shutil.copyfile(contract / 'portfolio.schema.json', working / 'design' / 'kristal-ekoh.schema.json')
+            shutil.copyfile(contract / 'README.md', working / 'docs' / 'KRISTAL_EKOH.md')
         (working/'design'/'composition-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n','utf8')
         (working/'arketype.instance.json').write_text(json.dumps({
              'format':'arketype.instance-origin/1.0-non-normatif',

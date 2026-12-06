@@ -29,3 +29,5 @@
 - [v1.5 Notes (Historical)](Update-Notes-v1-5)
 
 - [LattiK Navigation](LattiK-Navigation)
+
+- [Kristal EkoH](Kristal-EkoH)

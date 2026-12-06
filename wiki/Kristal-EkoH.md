@@ -1,0 +1,9 @@
+# Kristal EkoH
+
+The `kristal-ekoh` usage profile creates an empty personal workspace from the existing `dossier-suivi` archetype. The person can record a skill, how it was acquired and who assessed its level. The recipe adds references to official concepts, supporting records and revision history.
+
+The candidate payload schema lives in `contracts/kristal-ekoh/portfolio.schema.json`. A synthetic FakePlant example ships alongside it. The accompanying integration design defines how EkoH would index a limited, revocable excerpt.
+
+ESCO identifies the skill in the portfolio. A separately reviewed Framework crosswalk can connect it to the local Wikidata mirror. EkoH discovery reads released claims in scope. Smart Vote reads its existing CITE-F domain inputs.
+
+The canonical design is PRF-24 only; the Savoir-Faire draft is an alternative naming, not an additional registered profile. The selected official ESCO distribution is 1.2.1, all 28 languages. Konnaxion owns the reference import; the workspace contains no full catalogue. Neither the candidate schema nor the v11 workspace grants admission, activation, or disclosure rights.

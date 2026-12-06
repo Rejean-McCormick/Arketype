@@ -2371,6 +2371,73 @@
           "to": "c"
         }
       ]
+    },
+    {
+      "kind": "profile",
+      "slug": "kristal-ekoh",
+      "pattern": "hub",
+      "status": "illustration_non_canonique",
+      "caption": "A personal portfolio links each skill to its acquisition, assessment and supporting evidence. An authorized excerpt can be indexed by EkoH.",
+      "nodes": [
+        {
+          "id": "portfolio",
+          "label": "Personal portfolio",
+          "x": 330,
+          "y": 95
+        },
+        {
+          "id": "skill",
+          "label": "ESCO skill",
+          "x": 330,
+          "y": 25
+        },
+        {
+          "id": "acq",
+          "label": "Acquisition",
+          "x": 125,
+          "y": 95
+        },
+        {
+          "id": "level",
+          "label": "Contextual level",
+          "x": 535,
+          "y": 95
+        },
+        {
+          "id": "evidence",
+          "label": "Evidence references",
+          "x": 130,
+          "y": 175
+        },
+        {
+          "id": "ekoh",
+          "label": "Authorized EkoH excerpt",
+          "x": 480,
+          "y": 175
+        }
+      ],
+      "edges": [
+        {
+          "from": "portfolio",
+          "to": "skill"
+        },
+        {
+          "from": "portfolio",
+          "to": "acq"
+        },
+        {
+          "from": "portfolio",
+          "to": "level"
+        },
+        {
+          "from": "portfolio",
+          "to": "evidence"
+        },
+        {
+          "from": "portfolio",
+          "to": "ekoh"
+        }
+      ]
     }
   ],
   "language": "en"

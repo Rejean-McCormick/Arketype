@@ -1,6 +1,6 @@
 # Use-Case Profiles
 
-Arketype includes **23 situated profiles**. Each links a primary archetype to optional supporting forms and a design-only assembly. Their examples below are fictitious and explain structure; they are not sample canonical domain records.
+Arketype includes **24 situated profiles**. Each links a primary archetype to optional supporting forms and a design-only assembly. Their examples below are fictitious and explain structure; they are not sample canonical domain records.
 
 | Profile | Usage · domain | Primary archetype | Assembly |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Arketype includes **23 situated profiles**. Each links a primary archetype to op
 | `temoignages-enquete` — Attributed Testimony and Inquiry | evidence · civic | `deposition-temoignage` | `dossier-depositions` |
 | `situation-pedagogique-orchestrable` — Orchestrable Learning Situation | learning · education | `composition-hybride` | `situation-pedagogique-orchestrable` |
 | `navigation-cristalline` — LattiK — Crystalline Navigation | navigation · cross-domain | `federation-topologie` | `navigation-cristalline` |
+| `kristal-ekoh` — [Kristal EkoH](Kristal-EkoH) | evidence · workplace | `dossier-suivi` | `kristal-ekoh` |
 
 ## System Troubleshooting
 

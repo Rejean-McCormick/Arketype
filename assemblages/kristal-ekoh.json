@@ -1,0 +1,32 @@
+{
+  "format": "arketype.assembly-recipe/1.0-non-normatif",
+  "id": "kristal-ekoh",
+  "title": "Kristal EkoH",
+  "primary_archetype": "dossier-suivi",
+  "components": [
+    {
+      "archetype": "taxonomie-classification",
+      "relation": "reference_externe",
+      "status": "unresolved",
+      "design_note": "Pin ESCO by release. Preserve independently reviewed mappings to local Wikidata."
+    },
+    {
+      "archetype": "deposition-temoignage",
+      "relation": "projection_ou_reference",
+      "status": "unresolved",
+      "design_note": "Refer to attributed evidence without disclosing the underlying file by default."
+    },
+    {
+      "archetype": "registre-evenementiel",
+      "relation": "couche_candidate",
+      "status": "unresolved",
+      "design_note": "Track acquisitions, assessment revisions and sharing decisions over time."
+    }
+  ],
+  "composition_status": "design_only",
+  "logical_contract": "to_define",
+  "source_references": "to_pin_on_real_instance",
+  "authoritative_ownership": "to_decide",
+  "publication_authorization": false,
+  "guidance": "Keep the private portfolio and the EkoH discovery projection separate. Bind each admitted claim to a concrete audience and purpose."
+}

@@ -17,9 +17,9 @@ Arketype helps you explore, compare, and instantiate different structural forms 
 | --- | ---: | --- |
 | Archetypes | **19** | Distinct structural starting points |
 | Neutral workspaces | **19** | Empty local templates with separate `state_ref` identities |
-| Composition recipes | **25** | Design-only ways to combine forms while preserving boundaries |
-| Use-case profiles | **23** | Concrete scenarios such as troubleshooting, taxonomy and employee follow-up |
-| Situated diagrams | **42** | Labeled illustrations, one per archetype and use-case profile |
+| Composition recipes | **26** | Design-only ways to combine forms while preserving boundaries |
+| Use-case profiles | **24** | Concrete scenarios such as troubleshooting, taxonomy and employee follow-up |
+| Situated diagrams | **43** | Labeled illustrations, one per archetype and use-case profile |
 | Visual patterns | **10** | A shared vocabulary: tree, network, matrix, timeline, casefile and others |
 
 > **LattiK extension (2026-11-30):** [Overlay installation and current validation](docs/19_LATTIK_UPGRADE_VALIDATION.md). PRF-23 is included; ARK-20 remains a proposal.
@@ -96,7 +96,7 @@ The same foundation also supports UCKK-style federations, multi-use Ekole knowle
 
 ## New in 1.4.0: from structure to use-case and scope
 
-The **19 original structural archetypes remain intact**. Use-case profiles now specify five independent design dimensions: structural composition, usage family, domain, integration targets and authority/data boundaries. There are **23 use-case profiles**, **25 noncanonical assembly recipes**, and **42 diagrams**. The new profiles cover UCKK federation and Moodle export design, attributed traditions, contextual social organizations, mathematical proof landmarks/research, school/medical/civic casefiles, vehicle diagnosis, police/hospital operations, MediKristal knowledge orchestration, Québec education mapping, Ekole-style reuse, and testimony.
+The **19 original structural archetypes remain intact**. Use-case profiles now specify five independent design dimensions: structural composition, usage family, domain, integration targets and authority/data boundaries. There are **24 use-case profiles**, **26 noncanonical assembly recipes**, and **43 diagrams**. The new profiles cover UCKK federation and Moodle export design, attributed traditions, contextual social organizations, mathematical proof landmarks/research, school/medical/civic casefiles, vehicle diagnosis, police/hospital operations, MediKristal knowledge orchestration, Québec education mapping, Ekole-style reuse, and testimony.
 
 `arketype.py` now supports read-only local profile recognition and generation of a **noncanonical scope guidance** JSON. These are *suggestions*; neither scanning nor a matching filename proves content coverage, scientific validity or readiness. For multi-project archives, use `--focus` to avoid cross-project matches.
 

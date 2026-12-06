@@ -45,3 +45,7 @@ A new special-purpose use does **not** automatically require a new structural AR
 ## LattiK navigation
 
 PRF-23 `navigation-cristalline` is a cross-domain profile for recursively referenced maps. See [LattiK navigation](18_LATTIK_NAVIGATION.md). No new structural type or runtime contract is registered.
+
+## Kristal EkoH
+
+PRF-24 `kristal-ekoh` is a design-only personal skills portfolio using `dossier-suivi`. See [candidate contract](../contracts/kristal-ekoh/README.md). It does not introduce a structural archetype, canonical skill assertions, admission or sharing authority.

@@ -1,0 +1,31 @@
+{
+  "format": "arketype.kristal-ekoh.candidate/0.1",
+  "state_ref": "urn:kristal:state:fakeplant-demo-karim-ekoh",
+  "revision": 1,
+  "subject_ref": "urn:fakeplant:demo:karim",
+  "esco_release": "1.2.1",
+  "synthetic": true,
+  "claims": {
+    "http://data.europa.eu/esco/skill/8efb6150-2c43-4109-b3cd-41c3451698ea": {
+      "acquisitions": [
+        {"kind": "employment", "context": "Pratique en atelier de maintenance.", "asserted_by": "urn:fakeplant:demo:karim"}
+      ],
+      "assessments": []
+    },
+    "http://data.europa.eu/esco/skill/10cade4f-df4d-4408-8924-5994976fc798": {
+      "acquisitions": [
+        {"kind": "volunteering", "context": "Tournage de matchs de quartier.", "asserted_by": "urn:fakeplant:demo:karim"}
+      ],
+      "assessments": [
+        {
+          "level": "autonomous",
+          "rubric": "kristal-ekoh.proficiency/0.1",
+          "context": "Filmer une activité de quartier avec son propre matériel.",
+          "assessed_by": "urn:fakeplant:demo:karim",
+          "assessed_on": "2026-12-05",
+          "basis": "self_assessed"
+        }
+      ]
+    }
+  }
+}

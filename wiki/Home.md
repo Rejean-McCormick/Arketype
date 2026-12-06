@@ -12,9 +12,9 @@ Arketype answers: **Which structural archetype fits the knowledge you want to pr
 | --- | ---: | --- |
 | Structural archetypes | **19** | Stable source slugs and IDs |
 | Neutral historical workspace templates | **19** | Independent `state_ref` identities; legacy Kit 3.2.4 |
-| Composition recipes | **25** | Proposals marked `design_only`, not canonical merges |
-| Use-case profiles | **23** | Situated design and authority/data constraints |
-| Situated visual diagrams | **42** | Illustrative projections, not native Kristal graphs |
+| Composition recipes | **26** | Proposals marked `design_only`, not canonical merges |
+| Use-case profiles | **24** | Situated design and authority/data constraints |
+| Situated visual diagrams | **43** | Illustrative projections, not native Kristal graphs |
 | Visual patterns | **10** | Shared reader conventions |
 
 Use `catalogue/index.html` for the offline visual catalogue, or `Lancer_Arketype.pyw` for the optional Windows desktop launcher. This Wiki includes the supplied original SVG (`assets/logo-k.svg`, matching the recorded SHA-256). The **uploaded code snapshot**, however, does not contain the application `assets/` files; their presence in a complete local checkout must be verified.

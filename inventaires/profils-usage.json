@@ -2083,6 +2083,102 @@
         "No identity allocation, access, publication or activation authority",
         "Bounded traversal must detect cycles and report truncation"
       ]
+    },
+    {
+      "id": "PRF-24",
+      "slug": "kristal-ekoh",
+      "name": "Kristal EkoH",
+      "summary": "Describe skills a person chooses to make visible, with how they were acquired and what supports each stated level.",
+      "primary_archetype": "dossier-suivi",
+      "supporting_archetypes": [
+        "taxonomie-classification",
+        "deposition-temoignage",
+        "registre-evenementiel"
+      ],
+      "visual_pattern": "hub",
+      "secondary_patterns": [
+        "timeline"
+      ],
+      "situational_schema": "A personal portfolio links each ESCO skill claim to acquisition experiences and contextual assessments. A limited projection provides skill discovery in EkoH.",
+      "use_cases": [
+        "voluntary employee skill discovery",
+        "portable career and community portfolios",
+        "skill-based project invitations"
+      ],
+      "inputs": [
+        "ESCO skill URIs with source release",
+        "acquisition accounts",
+        "contextual level assessments",
+        "references to evidence"
+      ],
+      "outputs": [
+        "personal portfolio",
+        "permission-scoped EkoH projection"
+      ],
+      "boundaries": [
+        "The person controls the scope of disclosure.",
+        "A claim carries its issuer and evidence status.",
+        "Skill matching does not set a Smart Vote weight."
+      ],
+      "assemblage_reference": "kristal-ekoh",
+      "usage_family": "evidence",
+      "domain": "workplace",
+      "integration_targets": [
+        "EkoH",
+        "ESCO",
+        "Wikidata-local"
+      ],
+      "coverage_checks": [
+        {
+          "id": "chk-01",
+          "label": "Pinned concept identity and catalogue release",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-02",
+          "label": "Acquisition source and contextual level",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-03",
+          "label": "Evidence provenance and disclosure",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-04",
+          "label": "Revocable scoped discovery",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-05",
+          "label": "Reviewed crosswalk and coverage",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        }
+      ],
+      "scope_guidance": {
+        "purpose": "Discover skills shared voluntarily in the applicable context.",
+        "include_candidates": [
+          "skill claim",
+          "acquisition account",
+          "level rubric and assessment",
+          "evidence references",
+          "audience and purpose"
+        ],
+        "exclude_candidates": [
+          "private HR file",
+          "inferred qualifications",
+          "global expertise rank",
+          "automatic vote weight"
+        ],
+        "operational_authority": "external_required",
+        "unverified_by_default": true
+      },
+      "profile_status": "design_guidance_only"
     }
   ],
   "language": "en"
