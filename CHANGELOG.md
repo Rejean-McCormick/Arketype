@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Kristal EkoH extension (2026-12-06)
+
+- Registered PRF-24 `kristal-ekoh`, its descriptive recipe, situated diagram, CLI/profile metadata, HTML catalogue and Wiki source.
+- Consolidated the EkoH and Savoir-Faire drafts into one candidate portfolio schema (`arketype.kristal-ekoh.candidate/0.1`) and synthetic FakePlant example.
+- Preserved the 19 historical archetypes, Kit pins and release baseline. No native admission, external publication, score mutation or disclosure authority was added.
+- Focused Windows verification: one PRF-24 test passed and profile listing succeeded; full release and printable catalogue remain unqualified. See `docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md`.
+
 ## Unreleased — LattiK navigation extension (2026-11-30)
 
 - Registered PRF-23 and `navigation-cristalline` recipe, situated diagram, usage taxonomy and metadata recognition.

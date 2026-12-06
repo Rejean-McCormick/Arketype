@@ -7,3 +7,7 @@ The candidate payload schema lives in `contracts/kristal-ekoh/portfolio.schema.j
 ESCO identifies the skill in the portfolio. A separately reviewed Framework crosswalk can connect it to the local Wikidata mirror. EkoH discovery reads released claims in scope. Smart Vote reads its existing CITE-F domain inputs.
 
 The canonical design is PRF-24 only; the Savoir-Faire draft is an alternative naming, not an additional registered profile. The selected official ESCO distribution is 1.2.1, all 28 languages. Konnaxion owns the reference import; the workspace contains no full catalogue. Neither the candidate schema nor the v11 workspace grants admission, activation, or disclosure rights.
+
+## Qualification (2026-12-06)
+
+The operator reported a passing focused test and a successful CLI profile listing on Windows at the lot 01 change subsequently pushed as `6756b8f`. This demonstrates blank-workspace creation and profile registration, not admission, publication, evidence verification or disclosure. The full release and separate GitHub Wiki deployment have not been qualified. See the dated repository record `docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md`.

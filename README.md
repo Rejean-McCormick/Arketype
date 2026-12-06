@@ -96,7 +96,7 @@ The same foundation also supports UCKK-style federations, multi-use Ekole knowle
 
 ## New in 1.4.0: from structure to use-case and scope
 
-The **19 original structural archetypes remain intact**. Use-case profiles now specify five independent design dimensions: structural composition, usage family, domain, integration targets and authority/data boundaries. There are **24 use-case profiles**, **26 noncanonical assembly recipes**, and **43 diagrams**. The new profiles cover UCKK federation and Moodle export design, attributed traditions, contextual social organizations, mathematical proof landmarks/research, school/medical/civic casefiles, vehicle diagnosis, police/hospital operations, MediKristal knowledge orchestration, Québec education mapping, Ekole-style reuse, and testimony.
+The **19 original structural archetypes remain intact**. Use-case profiles now specify five independent design dimensions: structural composition, usage family, domain, integration targets and authority/data boundaries. There are **24 use-case profiles**, **26 noncanonical assembly recipes**, and **43 diagrams**. The new profiles cover UCKK federation and Moodle export design, attributed traditions, contextual social organizations, mathematical proof landmarks/research, school/medical/civic casefiles, vehicle diagnosis, police/hospital operations, MediKristal knowledge orchestration, Québec education mapping, Ekole-style reuse, testimony, LattiK navigation and the Kristal EkoH personal skills portfolio.
 
 `arketype.py` now supports read-only local profile recognition and generation of a **noncanonical scope guidance** JSON. These are *suggestions*; neither scanning nor a matching filename proves content coverage, scientific validity or readiness. For multi-project archives, use `--focus` to avoid cross-project matches.
 
@@ -158,6 +158,14 @@ The `wiki/` folder is **ready-to-publish Wiki content**, but GitHub stores a rep
 ## Branch 02 final-system alignment (2026-11-09)
 
 See [the English functional handoff and qualification limits](docs/17_BRANCH02_EXTERNAL_DRAFT4.md). This is an additive, owner-scoped alignment; no canonical state, public release or production deployment is implied.
+
+## Kristal EkoH extension — 2026-12-06
+
+PRF-24 `kristal-ekoh` is the single registered personal skills portfolio profile, based on `dossier-suivi`. The Savoir-Faire draft is an alternative design, not a second registered profile. See the [candidate contract](contracts/kristal-ekoh/README.md), [schema](contracts/kristal-ekoh/portfolio.schema.json) and [Wiki source](wiki/Kristal-EkoH.md).
+
+The catalogue now has 19 structural archetypes, 24 usage profiles, 26 design-only recipes and 43 situated diagrams. The declared 1.6.0 release baseline and historical Kit pins are unchanged. The HTML catalogue includes PRF-24; the historical printable PDF has not been regenerated. Konnaxion owns the ESCO catalogue and the future admission/discovery service. Creating a workspace does not establish admission, evidence validity or disclosure rights.
+
+On 2026-12-06 the operator reported a successful focused PRF-24 test (1/1) and profile listing on Windows after the lot 01 patch, subsequently pushed as `6756b8f`. See [dated qualification and limits](docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md). This is not a full release qualification.
 
 ## LattiK extension — 2026-11-30
 
