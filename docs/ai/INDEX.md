@@ -55,3 +55,5 @@ Read [`docs/18_LATTIK_NAVIGATION.md`](../18_LATTIK_NAVIGATION.md) for PRF-23 and
 ## Kristal EkoH (PRF-24)
 
 Read [`contracts/kristal-ekoh/README.md`](../../contracts/kristal-ekoh/README.md), the [candidate schema](../../contracts/kristal-ekoh/portfolio.schema.json), the [Wiki source](../../wiki/Kristal-EkoH.md) and the [dated qualification](../20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md). Verify `inventaires/profils-usage.json`, `assemblages/kristal-ekoh.json` and `tests/test_kristal_ekoh.py`. Konnaxion owns the ESCO import and future scoped disclosure. A design or blank workspace confers no native admission or publication authority. Do not instantiate Savoir-Faire as a parallel registered profile.
+
+For the experience candidate 0.2, read [`EXPERIENCE.md`](../../contracts/kristal-ekoh/EXPERIENCE.md) and [`docs/21_KRISTAL_EKOH_EXPERIENCE_2026-12-07.md`](../21_KRISTAL_EKOH_EXPERIENCE_2026-12-07.md). No native admission is claimed.

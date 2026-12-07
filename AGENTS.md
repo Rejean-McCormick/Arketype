@@ -46,7 +46,7 @@ Read `docs/18_LATTIK_NAVIGATION.md` before editing navigation designs. PRF-23 is
 
 ## Kristal EkoH extension
 
-Read `contracts/kristal-ekoh/README.md` and `docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md` for PRF-24. Keep the candidate portfolio distinct from a native Framework admission contract. Do not create a second Savoir-Faire profile, copy the ESCO catalogue into a personal workspace, mint semantic identifiers, or infer publication/disclosure from instantiation. Konnaxion owns its catalogue and local access decisions. Preserve the historical Kit pins and separate evidence from design.
+Read `contracts/kristal-ekoh/README.md` and `docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md` for PRF-24. Read `contracts/kristal-ekoh/EXPERIENCE.md` for the 0.2 experience candidate and version mapping. Keep both candidate formats distinct from a native Framework admission contract. Preserve portfolio 0.1, distinguish work assignment from individual contribution, and never infer a mastery score from an ESCO annotation. Do not create a second Savoir-Faire profile, copy the ESCO catalogue into a personal workspace, mint semantic identifiers, or infer publication/disclosure from instantiation. Konnaxion owns its catalogue and local access decisions. Preserve the historical Kit pins and separate evidence from design.
 
 <!-- c3-foundations-final-20261204 -->
 ## C3 foundation handoff

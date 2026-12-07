@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Kristal EkoH experience candidate (2026-12-07)
+
+- Extend PRF-24 with a separate versioned experience candidate 0.2, preserving historical portfolio 0.1 and all Kit pins.
+- Add contextual tasks, roles, ESCO occupation/skill/knowledge references, typed valuations and an attributed v6 draft mapping.
+- Include a minimal excerpt preview for consumer review, not a grant, and synthetic examples with six verified ESCO concepts.
+- Update profile metadata, diagram, HTML catalogue and Wiki. Native v7/v11 admission, certification and scoring remain outside this design.
+
 ## Unreleased — Kristal EkoH extension (2026-12-06)
 
 - Registered PRF-24 `kristal-ekoh`, its descriptive recipe, situated diagram, CLI/profile metadata, HTML catalogue and Wiki source.

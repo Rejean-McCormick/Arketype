@@ -1,5 +1,7 @@
 # Kristal EkoH
 
+**Extension du 7 décembre 2026 :** le [contrat d’expérience 0.2](EXPERIENCE.md) devient la proposition de conception pour les nouvelles expériences, sans remplacer le format historique 0.1 décrit ci-dessous. Les nouveaux espaces vierges reçoivent les deux schémas candidats et le schéma d’aperçu. Aucun exemple synthétique n’est injecté dans le canon.
+
 Un espace personnel pour conserver et partager ses savoir-faire, leur origine et le niveau auquel on les exerce. Le nom de catalogue est « Kristal EkoH » et son identifiant Arketype est `kristal-ekoh` (PRF-24).
 
 Chaque compétence a sa provenance. Karim peut dire qu’il a appris la mécanique en atelier et la caméra en filmant des matchs du quartier. On peut connaître l’origine d’un savoir-faire avant de disposer d’une évaluation de son niveau. Une attestation ou une observation a un auteur, une date, un contexte et une référence de preuve. Plusieurs évaluations peuvent coexister.

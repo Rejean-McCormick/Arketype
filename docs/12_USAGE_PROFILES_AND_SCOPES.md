@@ -48,4 +48,4 @@ PRF-23 `navigation-cristalline` is a cross-domain profile for recursively refere
 
 ## Kristal EkoH
 
-PRF-24 `kristal-ekoh` is a design-only personal skills portfolio using `dossier-suivi`. See [candidate contract](../contracts/kristal-ekoh/README.md). It does not introduce a structural archetype, canonical skill assertions, admission or sharing authority.
+PRF-24 `kristal-ekoh` is a design-only personal experience portfolio using `dossier-suivi`. The [experience candidate 0.2](../contracts/kristal-ekoh/EXPERIENCE.md) preserves separate task assertions, professional references, native-shaped valuations and an explicitly non-authorizing excerpt preview. See [candidate contract](../contracts/kristal-ekoh/README.md). It does not introduce a structural archetype, canonical skill assertions, admission or sharing authority.

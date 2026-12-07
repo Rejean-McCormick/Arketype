@@ -24,7 +24,10 @@ def svg(diagram: dict, decorative: bool = False) -> str:
         height=44 if pattern not in ('casefile','matrix') else 40
         # the first node is the anchor in hub/casefile/network
         role=' anchor' if i==0 and pattern in ('hub','casefile','network','tree') else ''
-        parts.append(f'<rect class="graph-node{role}" x="{x-width/2:g}" y="{y-height/2:g}" width="{width}" height="{height}" fill="{'#1e6864' if role else '#f4faf8'}" stroke="{'#1e6864' if role else '#42847e'}" stroke-width="2.5" rx="11"/>')
+        fill = '#1e6864' if role else '#f4faf8'
+        stroke = '#1e6864' if role else '#42847e'
+        text_fill = '#ffffff' if role else '#104c49'
+        parts.append(f'<rect class="graph-node{role}" x="{x-width/2:g}" y="{y-height/2:g}" width="{width}" height="{height}" fill="{fill}" stroke="{stroke}" stroke-width="2.5" rx="11"/>')
         lbl=n['label']
         if len(lbl)>15 and ' ' in lbl:
             chunks=lbl.split(' ')
@@ -33,11 +36,11 @@ def svg(diagram: dict, decorative: bool = False) -> str:
                 if not line1 or len(line1)+len(word)+1<15:line1=(line1+' '+word).strip()
                 else: line2=(line2+' '+word).strip()
             if line2:
-                parts.append(f'<text class="node-label" font-size="15" font-family="sans-serif" font-weight="600" fill="{'#ffffff' if role else '#104c49'}" x="{x}" y="{y-4}" text-anchor="middle"><tspan x="{x}">{escape(line1)}</tspan><tspan x="{x}" dy="15">{escape(line2)}</tspan></text>')
+                parts.append(f'<text class="node-label" font-size="15" font-family="sans-serif" font-weight="600" fill="{text_fill}" x="{x}" y="{y-4}" text-anchor="middle"><tspan x="{x}">{escape(line1)}</tspan><tspan x="{x}" dy="15">{escape(line2)}</tspan></text>')
             else:
-                parts.append(f'<text class="node-label" font-size="15" font-family="sans-serif" font-weight="600" fill="{'#ffffff' if role else '#104c49'}" x="{x}" y="{y+4}" text-anchor="middle">{escape(lbl)}</text>')
+                parts.append(f'<text class="node-label" font-size="15" font-family="sans-serif" font-weight="600" fill="{text_fill}" x="{x}" y="{y+4}" text-anchor="middle">{escape(lbl)}</text>')
         else:
-            parts.append(f'<text class="node-label" font-size="15" font-family="sans-serif" font-weight="600" fill="{'#ffffff' if role else '#104c49'}" x="{x}" y="{y+4}" text-anchor="middle">{escape(lbl)}</text>')
+            parts.append(f'<text class="node-label" font-size="15" font-family="sans-serif" font-weight="600" fill="{text_fill}" x="{x}" y="{y+4}" text-anchor="middle">{escape(lbl)}</text>')
     parts.append('</svg>')
     return ''.join(parts)
 

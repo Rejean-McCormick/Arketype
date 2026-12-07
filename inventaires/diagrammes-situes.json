@@ -2377,41 +2377,41 @@
       "slug": "kristal-ekoh",
       "pattern": "hub",
       "status": "illustration_non_canonique",
-      "caption": "A personal portfolio links each skill to its acquisition, assessment and supporting evidence. An authorized excerpt can be indexed by EkoH.",
+      "caption": "An experience assertion links actual work to its source, ESCO concepts and contextual valuations. EkoH preview is not a sharing grant.",
       "nodes": [
         {
           "id": "portfolio",
-          "label": "Personal portfolio",
+          "label": "Experience assertion",
           "x": 330,
           "y": 95
         },
         {
           "id": "skill",
-          "label": "ESCO skill",
+          "label": "ESCO concepts",
           "x": 330,
           "y": 25
         },
         {
           "id": "acq",
-          "label": "Acquisition",
+          "label": "Role and task",
           "x": 125,
           "y": 95
         },
         {
           "id": "level",
-          "label": "Contextual level",
+          "label": "Typed valuations",
           "x": 535,
           "y": 95
         },
         {
           "id": "evidence",
-          "label": "Evidence references",
+          "label": "Source and evidence",
           "x": 130,
           "y": 175
         },
         {
           "id": "ekoh",
-          "label": "Authorized EkoH excerpt",
+          "label": "Excerpt preview",
           "x": 480,
           "y": 175
         }

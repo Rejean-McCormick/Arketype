@@ -233,7 +233,10 @@ def create(type_slug: str, slug: str, title: str, parent: str | Path,
         if usage_profile == 'kristal-ekoh':
             contract = ROOT / 'contracts' / 'kristal-ekoh'
             shutil.copyfile(contract / 'portfolio.schema.json', working / 'design' / 'kristal-ekoh.schema.json')
+            shutil.copyfile(contract / 'experience.schema.json', working / 'design' / 'kristal-ekoh-experience.schema.json')
+            shutil.copyfile(contract / 'excerpt-preview.schema.json', working / 'design' / 'kristal-ekoh-excerpt-preview.schema.json')
             shutil.copyfile(contract / 'README.md', working / 'docs' / 'KRISTAL_EKOH.md')
+            shutil.copyfile(contract / 'EXPERIENCE.md', working / 'docs' / 'EXPERIENCE.md')
         (working/'design'/'composition-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n','utf8')
         (working/'arketype.instance.json').write_text(json.dumps({
              'format':'arketype.instance-origin/1.0-non-normatif',

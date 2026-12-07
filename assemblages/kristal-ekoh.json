@@ -20,7 +20,7 @@
       "archetype": "registre-evenementiel",
       "relation": "couche_candidate",
       "status": "unresolved",
-      "design_note": "Track acquisitions, assessment revisions and sharing decisions over time."
+      "design_note": "Track experience assertions, contribution, valuation revisions and external sharing decisions over time."
     }
   ],
   "composition_status": "design_only",
@@ -28,5 +28,5 @@
   "source_references": "to_pin_on_real_instance",
   "authoritative_ownership": "to_decide",
   "publication_authorization": false,
-  "guidance": "Keep the private portfolio and the EkoH discovery projection separate. Bind each admitted claim to a concrete audience and purpose."
+  "guidance": "Keep the private experience assertions and EkoH discovery projection separate. Link actual tasks to ESCO occupations, skills and knowledge; bind admitted assertions to a concrete audience and purpose."
 }

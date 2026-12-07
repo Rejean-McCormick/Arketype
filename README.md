@@ -161,7 +161,7 @@ See [the English functional handoff and qualification limits](docs/17_BRANCH02_E
 
 ## Kristal EkoH extension — 2026-12-06
 
-PRF-24 `kristal-ekoh` is the single registered personal skills portfolio profile, based on `dossier-suivi`. The Savoir-Faire draft is an alternative design, not a second registered profile. See the [candidate contract](contracts/kristal-ekoh/README.md), [schema](contracts/kristal-ekoh/portfolio.schema.json) and [Wiki source](wiki/Kristal-EkoH.md).
+PRF-24 `kristal-ekoh` is the single registered personal experience profile, based on `dossier-suivi`. The [experience candidate 0.2](contracts/kristal-ekoh/EXPERIENCE.md) adds contextual roles, tasks, source citations and typed valuations while preserving the historical portfolio 0.1 unchanged. The Savoir-Faire draft is an alternative design, not a second registered profile. See the [candidate contract](contracts/kristal-ekoh/README.md), [schema](contracts/kristal-ekoh/portfolio.schema.json) and [Wiki source](wiki/Kristal-EkoH.md).
 
 The catalogue now has 19 structural archetypes, 24 usage profiles, 26 design-only recipes and 43 situated diagrams. The declared 1.6.0 release baseline and historical Kit pins are unchanged. The HTML catalogue includes PRF-24; the historical printable PDF has not been regenerated. Konnaxion owns the ESCO catalogue and the future admission/discovery service. Creating a workspace does not establish admission, evidence validity or disclosure rights.
 
