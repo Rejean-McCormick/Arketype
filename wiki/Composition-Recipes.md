@@ -1,6 +1,6 @@
 # Composition Recipes
 
-The library contains **26 noncanonical composition recipes** under `assemblages/`. They describe how multiple archetype responsibilities **might** be related. They do not implement cross-state merging, data transport, validation, activation or publication.
+The library contains **27 noncanonical composition recipes** under `assemblages/`. They describe how multiple archetype responsibilities **might** be related. They do not implement cross-state merging, data transport, validation, activation or publication.
 
 | Recipe ID | English scenario | Primary archetype | Proposed supporting archetypes |
 | --- | --- | --- | --- |
@@ -30,6 +30,7 @@ The library contains **26 noncanonical composition recipes** under `assemblages/
 | `univers-medias` | Media Universe | `univers-oeuvres-medias` | `compilation-collection`, `registre-evenementiel` |
 | `navigation-cristalline` | LattiK — Crystalline Navigation | `federation-topologie` | `carte-jalons-preuves`, `modele-multiplexe`, `taxonomie-classification` |
 | `kristal-ekoh` | Kristal EkoH | `dossier-suivi` | `taxonomie-classification`, `deposition-temoignage`, `registre-evenementiel` |
+| `organisation-operations` | Organisation and Operations | `composition-hybride` | `modele-multiplexe`, `dossier-suivi`, `procedure-protocole`, `registre-evenementiel`, `etat-systemes` |
 
 ## Rules that apply to every composition
 

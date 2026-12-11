@@ -2181,6 +2181,119 @@
         "unverified_by_default": true
       },
       "profile_status": "design_guidance_only"
+    },
+    {
+      "id": "PRF-25",
+      "slug": "organisation-operations",
+      "name": "Organisation and Operations",
+      "summary": "Preserve authorized organizational context, work, governance and historical evidence in independently owned Kristals.",
+      "primary_archetype": "composition-hybride",
+      "supporting_archetypes": [
+        "modele-multiplexe",
+        "dossier-suivi",
+        "procedure-protocole",
+        "registre-evenementiel",
+        "etat-systemes"
+      ],
+      "visual_pattern": "hub",
+      "secondary_patterns": [
+        "timeline",
+        "multilayer"
+      ],
+      "situational_schema": "Orgo work and Konnaxion governance use separate owner-scoped Kristals; a private recovery point is distinct from the semantic projection.",
+      "use_cases": [
+        "Orgo case and workflow history",
+        "Konnaxion collective governance and decisions",
+        "Owner-authorized recovery design"
+      ],
+      "inputs": [
+        "Owner and instance scope; source revision",
+        "Actor roles and relations, work or governance records",
+        "Versioned procedures and event evidence",
+        "Declared recovery coverage and dependencies"
+      ],
+      "outputs": [
+        "Owner-specific semantic projection candidate",
+        "Private recovery package candidate (contract not adopted)",
+        "Explicit pinned references between independent artifacts"
+      ],
+      "boundaries": [
+        "No shared database, inferred equivalence or automatic cross-owner mutation.",
+        "Semantic projection is not a complete recovery payload.",
+        "No public disclosure or transfer of non-clonable private rows across releases.",
+        "No access, execution, restoration or activation grant. Local conservation does not depend on Da’at."
+      ],
+      "assemblage_reference": "organisation-operations",
+      "usage_family": "orchestration",
+      "domain": "cross-domain",
+      "integration_targets": [
+        "Orgo",
+        "Konnaxion"
+      ],
+      "coverage_checks": [
+        {
+          "id": "chk-01",
+          "label": "Exact owner, instance and source scope; stable identities and provenance",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-02",
+          "label": "Orgo or Konnaxion variant and typed relations; no inferred equivalence",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-03",
+          "label": "Semantic coverage, missing fields and separately declared recovery coverage",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-04",
+          "label": "Pinned owner/native contract and compatibility; logical versus physical integrity",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-05",
+          "label": "Private access, retention and keys; no disclosure or non-clonable private transfer",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-06",
+          "label": "Owner-consistent checkpoint and isolated restore evidence; external effects reconciled",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        },
+        {
+          "id": "chk-07",
+          "label": "Dependency availability, authorized activation and independently measured RPO/RTO",
+          "evaluation": "manual_evidence_required",
+          "status": "not_evaluated"
+        }
+      ],
+      "scope_guidance": {
+        "purpose": "Describe authorized organization/work or governance preservation without changing owner authority.",
+        "include_candidates": [
+          "Owner scope and provenance",
+          "Typed organizational relations",
+          "Cases or governance records",
+          "Procedures, events and observed states",
+          "Separately declared recovery evidence"
+        ],
+        "exclude_candidates": [
+          "Credentials and secret keys",
+          "Unauthorized personal EkoH records",
+          "Cross-release private-row transfer",
+          "Automatic action replay",
+          "Unapproved native recovery payload"
+        ],
+        "operational_authority": "external_required",
+        "unverified_by_default": true
+      },
+      "profile_status": "design_guidance_only"
     }
   ],
   "language": "en"

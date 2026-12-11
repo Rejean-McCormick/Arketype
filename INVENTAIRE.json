@@ -1,24 +1,29 @@
 {
   "files": [
     {
+      "path": ".gitattributes",
+      "sha256": "70cb6e47c0602594410c2caaacec66e024683624a76d5f88543623222c5c05ff",
+      "size_bytes": 166
+    },
+    {
       "path": ".github/workflows/tests.yml",
-      "sha256": "25f23defbeab14d45ecf6bdc6904f4590f96c6ae6894f802aadddf2b4a519246",
-      "size_bytes": 398
+      "sha256": "8a9684c4fcaac4bcf4a913499235b93fe41a1b62502b05a6a962495f3e18c148",
+      "size_bytes": 696
     },
     {
       "path": ".gitignore",
-      "sha256": "5fe9d624d5dfa978fc409ee8bfc076c69126de55ba3550feb00de9600539c397",
-      "size_bytes": 275
+      "sha256": "378e76233e7e700bb3dd102d3c8026d314c7654901d07ac7c2dc755405bea04b",
+      "size_bytes": 662
     },
     {
       "path": "AGENTS.md",
-      "sha256": "2abcfb96968921367e8769d4551f53c2e7076ee361696a7425eadbb3289e8d6d",
-      "size_bytes": 2964
+      "sha256": "3c87f3b48cea2e8e2456ec348ce233f3262e7349c67fcee523cc795d94fb2fda",
+      "size_bytes": 5652
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "c3d3c7094c2ebda0c792da856a7f4e1290c51e9fb2aa45e488a72f1fadcaced8",
-      "size_bytes": 3068
+      "sha256": "7c751c81de0033fe60c763977063b9d8d1236ac465f4a8275ad971887ca4c4ad",
+      "size_bytes": 4827
     },
     {
       "path": "DESCRIPTION_GITHUB_EN.txt",
@@ -32,8 +37,8 @@
     },
     {
       "path": "GitSink.bat",
-      "sha256": "15b0af32d211ff210de0ed87eb4b374cf41f9302d92baf82a464a518ffe2c97e",
-      "size_bytes": 781
+      "sha256": "39808aa8e657ef581c52b45559ba6b9f739ab881a9794bbc0ded644009c15356",
+      "size_bytes": 2823
     },
     {
       "path": "Lancer_Arketype.pyw",
@@ -47,18 +52,18 @@
     },
     {
       "path": "README.md",
-      "sha256": "6a5912a1784ce36e443e6b79135faf2610ffd432fdc3605618f726ae4b3e4565",
-      "size_bytes": 11681
+      "sha256": "1b6e9d4902cbe5944fffcdf3e1def7acfaa5d999e2604fbb37071606771c5cd4",
+      "size_bytes": 16813
     },
     {
       "path": "SNAPSHOT_INDEX.txt",
-      "sha256": "777f3da1fd6127f49ad58ab78cabace324154923c768b60e9acb3adb74f5ad4c",
-      "size_bytes": 43171
+      "sha256": "1decde7bdc02b6eae8e380f2effd0147ce52bf633192fdb06ee8fc363a28e60b",
+      "size_bytes": 45338
     },
     {
       "path": "VALIDATION_160.md",
-      "sha256": "5fbb1b2d93f5dd29a13b5c30184e5738e66668c269024dba85bef11c18d5acbe",
-      "size_bytes": 3375
+      "sha256": "7ec681fcc515e7af05a480572a389043c44485bafe9f0f7d7a776d38f62b80a2",
+      "size_bytes": 3665
     },
     {
       "path": "VALIDATION_V15.md",
@@ -167,13 +172,18 @@
     },
     {
       "path": "arketype.py",
-      "sha256": "8279c805203e4cfd6287894a82597fd7777e6b44921727d472cb35335617f152",
-      "size_bytes": 34573
+      "sha256": "daf52c28c043e66672b416abbbc61157d3b98e53b7bee53a5e13835e0ebfb5f0",
+      "size_bytes": 36473
     },
     {
       "path": "arketype_ecosystem.py",
       "sha256": "729ec14fdf292e7d8d757bd18ad571565276ef3b05cdf7d9fa95c81ae0fb65cf",
       "size_bytes": 12344
+    },
+    {
+      "path": "arketype_external_kit.py",
+      "sha256": "7929fe561e8bf18629bc418cd27f4cd31ca3eea1c0125643c1275ac0fa053624",
+      "size_bytes": 3811
     },
     {
       "path": "arketype_gui.py",
@@ -246,6 +256,11 @@
       "size_bytes": 738
     },
     {
+      "path": "assemblages/kristal-ekoh.json",
+      "sha256": "8148ab2ec18e9a27093dda5d9fa081d3400685720bd3919d1df6bee2012791af",
+      "size_bytes": 1348
+    },
+    {
       "path": "assemblages/livre-recettes.json",
       "sha256": "d8bcbc9c3fcc5900840c5405695b65d28237ca1eb7b04c38f5afc1e2286980b9",
       "size_bytes": 744
@@ -256,9 +271,19 @@
       "size_bytes": 1277
     },
     {
+      "path": "assemblages/navigation-cristalline.json",
+      "sha256": "4e4d860666866047a5c237d9946675b2debc073ed5d28c91027207e0ea2d2b13",
+      "size_bytes": 1216
+    },
+    {
       "path": "assemblages/operations-protocoles.json",
       "sha256": "62e1518ea6618e96447bf4d99e4638fd2acfa6727f1fc2c99df6dc4289ba2ad1",
       "size_bytes": 1019
+    },
+    {
+      "path": "assemblages/organisation-operations.json",
+      "sha256": "1c045b3c66839f92467abc44bc41cb445c5dc1c500bc93a2a9d9ffb8a8074eee",
+      "size_bytes": 1504
     },
     {
       "path": "assemblages/organisations-contextuelles.json",
@@ -274,6 +299,11 @@
       "path": "assemblages/recherche-mathematique.json",
       "sha256": "6e4edeed36c3e8232dad371a83fe72d1b078e40c4a3d115ccae1e51d37b6c2ee",
       "size_bytes": 1015
+    },
+    {
+      "path": "assemblages/situation-pedagogique-orchestrable.json",
+      "sha256": "ca206ac8be9fe82b44b2c921a450786f10d756fcc6556d91d15a94ad746616dd",
+      "size_bytes": 2118
     },
     {
       "path": "assemblages/suivi-employe.json",
@@ -321,6 +351,26 @@
       "size_bytes": 4800
     },
     {
+      "path": "catalogue/Arketype_Catalogue_Visuel_v1.2.1.pdf",
+      "sha256": "ea10a233056e1a286dac6d32758d01b8503e1d95344ea3013a6842a9a125b2b6",
+      "size_bytes": 99076
+    },
+    {
+      "path": "catalogue/Arketype_Visual_Catalogue_v1.2.2.pdf",
+      "sha256": "5dd65c2c8ccb7001f5d3e6151a6a90c63c3d28903a1d6b116c8c9261eab38ac8",
+      "size_bytes": 97159
+    },
+    {
+      "path": "catalogue/Arketype_Visual_Catalogue_v1.3.0.pdf",
+      "sha256": "fe590b363ea46727d4900fd6f662516512d5b350b959eebed6adf018c8103731",
+      "size_bytes": 97158
+    },
+    {
+      "path": "catalogue/Arketype_Visual_Catalogue_v1.4.0.pdf",
+      "sha256": "5654b15fe9aedb47e95ae83833cc665662d8e8e62bf9b2886f9491a2c0804b52",
+      "size_bytes": 134803
+    },
+    {
       "path": "catalogue/__init__.py",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "size_bytes": 0
@@ -332,13 +382,83 @@
     },
     {
       "path": "catalogue/index.html",
-      "sha256": "cec323d63b7171d4dbb8fff7c8b1fff8ee30f38d0ad4024164c7d990027339ce",
-      "size_bytes": 201243
+      "sha256": "273296a3113cbec1f52abef59bc153f5d38ca2ea20f99a27bb675c942112e8e0",
+      "size_bytes": 225530
     },
     {
       "path": "catalogue/renderer.py",
-      "sha256": "2e27e4a254f2e9986aff321ca9faa296637a9a4f1faee337dcd6a57538312bd2",
-      "size_bytes": 22612
+      "sha256": "5e82c93692a2b4e1fa4068cb6d5dff31045d7432adf8d2af59876297b1814eff",
+      "size_bytes": 22640
+    },
+    {
+      "path": "contracts/kristal-ekoh/EXPERIENCE.md",
+      "sha256": "2076336ea16fb6cc1e426c8efc2f9f97afd4bc4066910dbac4aabfad0c3ea0b7",
+      "size_bytes": 7692
+    },
+    {
+      "path": "contracts/kristal-ekoh/README.md",
+      "sha256": "2976a392cb87fde96a233d79f8fc8f1ab1cc2566a1b1a9ff7b2e611556440cf6",
+      "size_bytes": 6855
+    },
+    {
+      "path": "contracts/kristal-ekoh/esco-example-verification.json",
+      "sha256": "cd7d0adb7f13aced8e4e06fd19001b01ae2e642006124aab7be36550061427ec",
+      "size_bytes": 2153
+    },
+    {
+      "path": "contracts/kristal-ekoh/excerpt-preview.schema.json",
+      "sha256": "6e30485332c42bd453030011b65816aba7b98dd483c57f1c6eb2ab9891b86370",
+      "size_bytes": 2885
+    },
+    {
+      "path": "contracts/kristal-ekoh/experience.py",
+      "sha256": "985df0636393d477862462a3c63fd3eb018cf909f5d7e7a5fd85652a607cb8cd",
+      "size_bytes": 5402
+    },
+    {
+      "path": "contracts/kristal-ekoh/experience.schema.json",
+      "sha256": "9c62fd3710d9497cf2d3578eb448e65f77c5c25260bd7294e4d8ded62baede07",
+      "size_bytes": 11980
+    },
+    {
+      "path": "contracts/kristal-ekoh/fakeplant-excerpt-preview.example.json",
+      "sha256": "e45007abc05be8d0ee427256992ab99dac214557af5ea0915c1a54c8e15e1abe",
+      "size_bytes": 835
+    },
+    {
+      "path": "contracts/kristal-ekoh/fakeplant-experience.example.json",
+      "sha256": "3804e17447ae49c47dcc67552ebef6af3f85702e3096fd344e5e324862801e96",
+      "size_bytes": 7351
+    },
+    {
+      "path": "contracts/kristal-ekoh/fakeplant-karim.example.json",
+      "sha256": "b4bdd25e202452a70d439ad2d0ea59a6995f92f722174e503039fd138aae6cc3",
+      "size_bytes": 1130
+    },
+    {
+      "path": "contracts/kristal-ekoh/fakeplant-v6-draft.example.json",
+      "sha256": "34ee7261965692f4945ca87b78b2b1892b788eebb9d767c5e76e738a5498376d",
+      "size_bytes": 10630
+    },
+    {
+      "path": "contracts/kristal-ekoh/portfolio.schema.json",
+      "sha256": "e31cd57ae738e13d413806ef47aa7a0c63e622d85b23767ce2ecf5c38fcbc4ed",
+      "size_bytes": 2829
+    },
+    {
+      "path": "contracts/organisation-operations/README.md",
+      "sha256": "01a8393ffe026b53ee917d2e5bcbcafdef2b1502c994c864d61286c4e9024722",
+      "size_bytes": 2886
+    },
+    {
+      "path": "contracts/spek-rhetorical-guidance.json",
+      "sha256": "820fbf8f1c11d1bdb02b1137bff3c1dc2543d80d42d9850b326a8254f4b6fe5c",
+      "size_bytes": 8140
+    },
+    {
+      "path": "contracts/structural-profiles.json",
+      "sha256": "c597d696e840817a698573d6a97fd543416f98db76fc7cc6b47dd3f13ae88088",
+      "size_bytes": 14554
     },
     {
       "path": "docs/01_CONCEPTS.md",
@@ -392,13 +512,13 @@
     },
     {
       "path": "docs/11_CATALOGUE_HTML.md",
-      "sha256": "be4a16f2d608b12956da7ad738f449919a89c6e87ccb9e143aa6e1476cd5bbe0",
+      "sha256": "44bac6a641ce3579da83b1fb1b678c403b5fe5b271bd9040cf744dcf83ee1515",
       "size_bytes": 676
     },
     {
       "path": "docs/12_USAGE_PROFILES_AND_SCOPES.md",
-      "sha256": "ec7ad132ed3ffef058cfdeeb238cbc0b6f47231721c48d8cd4c54c2e41954133",
-      "size_bytes": 3822
+      "sha256": "4dee32a364c027b50a990795d4d61ffc3622c68890cad370d797e7ab48cba2d0",
+      "size_bytes": 9602
     },
     {
       "path": "docs/13_SKOPE_COMPATIBILITY.md",
@@ -412,13 +532,83 @@
     },
     {
       "path": "docs/15_MISE_A_JOUR_ARKETYPE_160.md",
-      "sha256": "791d1e56085af454868544e7a178fafd0cdac6ab16544143e77db804e358b5f7",
-      "size_bytes": 3441
+      "sha256": "121d86443de6451fcd69526710642fc613278f2220507f4a273c3791db283513",
+      "size_bytes": 3726
+    },
+    {
+      "path": "docs/16_SPEK_RHETORICAL_GUIDANCE.md",
+      "sha256": "6d0af2a90be87dbcca422484cb1d58decc215af23e90d133a0da4eb7265c8c3f",
+      "size_bytes": 409
+    },
+    {
+      "path": "docs/17_BRANCH02_EXTERNAL_DRAFT4.md",
+      "sha256": "ef833c3150f2b623ba6a8dcaa4425c794aa738fe68d342671a2a47d41e41236a",
+      "size_bytes": 2497
+    },
+    {
+      "path": "docs/18_LATTIK_NAVIGATION.md",
+      "sha256": "0610f05abe0e6287191ee5c7ae956e06869d0e5332b6be114b51eaf1c3d2e12a",
+      "size_bytes": 3902
+    },
+    {
+      "path": "docs/19_LATTIK_UPGRADE_VALIDATION.md",
+      "sha256": "08c383ef87f009b4605021ed0566d579542dbf705e7e21e883c613ccaa229972",
+      "size_bytes": 2659
+    },
+    {
+      "path": "docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md",
+      "sha256": "4022623ae17f42a5bfe77bd6101be79cfd9f0a90ae2f75747798fffe950817c0",
+      "size_bytes": 2319
+    },
+    {
+      "path": "docs/21_KRISTAL_EKOH_EXPERIENCE_2026-12-07.md",
+      "sha256": "0f69586fc173f1c93718f99d1deae05a2d02282d51b937cb03c29802536007a2",
+      "size_bytes": 3578
+    },
+    {
+      "path": "docs/22_KRISTAL_EKOH_FAKEPLANT_HANDOFF_2026-12-10.md",
+      "sha256": "07c3f4a35bd432cf20a2d311fa9d9bd9960cfe50c86c2f3648a0eca243b4b389",
+      "size_bytes": 2038
+    },
+    {
+      "path": "docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md",
+      "sha256": "d7fbf36537c7feb4fa14d8fb58ae8aef407b2d93a8003da0a12572f109ab2363",
+      "size_bytes": 2068
     },
     {
       "path": "docs/ECOSYSTEM_ALIGNMENT.md",
-      "sha256": "703c4b7501fd996b938f787bdab088ab2c49e6afc988e44ea283a008c90f583c",
-      "size_bytes": 5257
+      "sha256": "8cc7b2bb98421af29452d3b9a27797630d2459c025d705b5d472444a4066b145",
+      "size_bytes": 6282
+    },
+    {
+      "path": "docs/MULTILINGUE_ARCHITECTURE.md",
+      "sha256": "6e4f0059891f5181ad8fe74c8bcaa5fd7448c17ba6620373f995f6ee87742a78",
+      "size_bytes": 4587
+    },
+    {
+      "path": "docs/SNAPSHOT_VERIFICATION_2026-10-27.md",
+      "sha256": "7c1dd96fa5d2b1ce5f8268f815e5ee141bfe0036adcf7fe7d955457555e939b9",
+      "size_bytes": 3939
+    },
+    {
+      "path": "docs/ai/AI_CONTEXT.md",
+      "sha256": "ee8d0123c35c8f18a8bb84232384c5cb5145a864a9be71fe16fde73fea3f5ac1",
+      "size_bytes": 4540
+    },
+    {
+      "path": "docs/ai/C3_FOUNDATIONS_HANDOFF.md",
+      "sha256": "46841fd36f10585b808b843814a69e278a7cca19b0bbb66be800600314eb3ef3",
+      "size_bytes": 1480
+    },
+    {
+      "path": "docs/ai/INDEX.md",
+      "sha256": "34bcbc5edd6802a772b3ae6cbd2cebc938edddcbf1b9bae4d3aefb7021fdeee3",
+      "size_bytes": 6307
+    },
+    {
+      "path": "docs/ai/REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md",
+      "sha256": "af45d397875b2ae2e94c5f4b5613c8661a2a5b5ff2ed6f9aed8e5f964e730e66",
+      "size_bytes": 1762
     },
     {
       "path": "examples/scope-guidance-preuves.json",
@@ -447,8 +637,8 @@
     },
     {
       "path": "inventaires/diagrammes-situes.json",
-      "sha256": "05a5591ccd711d49ef069e271346a31fcb8957675c5024614ff2ec7fd8f6a432",
-      "size_bytes": 46552
+      "sha256": "692ae5edf1102fb56caabc7061ae8587c6c1ef9fb346738f636e742dff49097d",
+      "size_bytes": 52764
     },
     {
       "path": "inventaires/grammaire-visuelle.json",
@@ -457,13 +647,13 @@
     },
     {
       "path": "inventaires/profils-usage.json",
-      "sha256": "f4b49fad2bed55330a55be8bfc572e93bd34cfa8e000cf54dcfac8d1769a90b0",
-      "size_bytes": 59129
+      "sha256": "aad47270a7cec1890f6aaf157cc6d403660c90592300fe29de24b9c1a6124786",
+      "size_bytes": 76401
     },
     {
       "path": "inventaires/taxonomie-usages.json",
-      "sha256": "3b2ad4ed35a30996bca3bdc72e17163ded5881bdae3d5291d4180ba840345e32",
-      "size_bytes": 1933
+      "sha256": "a6971afdbf87217152df16317ed7bf161bf8601f7e9f0ba8169b7420d9e1dba0",
+      "size_bytes": 2079
     },
     {
       "path": "modeles/carte-jalons-preuves/.gitignore",
@@ -4126,6 +4316,11 @@
       "size_bytes": 123848
     },
     {
+      "path": "proposals/ark-20-reseau-cristallin.json",
+      "sha256": "57688a00f143cc965f6d28bdfce44df0dec229e9feb71e1d9de66805c0a6833d",
+      "size_bytes": 1456
+    },
+    {
       "path": "schemas/archetype.schema.json",
       "sha256": "c33ee4a3701999fa560fe9702ebdbebce3366c5d44e9d1b3a085912a5fd7ae66",
       "size_bytes": 1670
@@ -4146,14 +4341,29 @@
       "size_bytes": 1685
     },
     {
+      "path": "spek_guidance.py",
+      "sha256": "a98d353f21cb9e8c2b2249bb73c556972653d5fb1f9a7b2ff2e3635c93227f81",
+      "size_bytes": 3202
+    },
+    {
+      "path": "structural_observer.py",
+      "sha256": "46f2f6bec97189d06aa8f8467be12805998ab9f91e72d9f20f9be3c2f8a48524",
+      "size_bytes": 9579
+    },
+    {
       "path": "test-results.json",
       "sha256": "14f75490af98911d793905c2d8dd955cff9011cf1511e56068cfad8a3cb1e09e",
       "size_bytes": 332
     },
     {
       "path": "tests/test_arketype.py",
-      "sha256": "5ab7b6147f6a5fe75191f00f8c2cb73abfad761886962d47f0194227327ba4a3",
+      "sha256": "3ef618c880c37122499a0f6e35a55b4f730235ac030e30f9b76b364244ed92ee",
       "size_bytes": 11460
+    },
+    {
+      "path": "tests/test_branch02_external_kit.py",
+      "sha256": "ba9d8e5814ec58fbffabbb08c252596731363a5b9a5d76caa301bb729d7268da",
+      "size_bytes": 3435
     },
     {
       "path": "tests/test_ecosystem.py",
@@ -4161,9 +4371,39 @@
       "size_bytes": 6024
     },
     {
+      "path": "tests/test_kristal_ekoh.py",
+      "sha256": "916cc6f4bc9279c54c9877d41df14d3b19ddf6176c2fa4266ca81a27f6b92afe",
+      "size_bytes": 1195
+    },
+    {
+      "path": "tests/test_kristal_ekoh_experience.py",
+      "sha256": "ccf9ce00facf05bcb3842b3ecf1264c96f7bcb70c2d44f9f5fdb8d51d6226e3b",
+      "size_bytes": 6440
+    },
+    {
+      "path": "tests/test_lattik_navigation.py",
+      "sha256": "c8b8f8cafc8489cf8cf99f149b954cddd06cb17c1f5b8470b5995c649ed8495b",
+      "size_bytes": 4414
+    },
+    {
       "path": "tests/test_launcher.py",
       "sha256": "29935574b42213f42f42faf600c3555cd5e5b938596e6f27d11787cd0a14e94e",
       "size_bytes": 4348
+    },
+    {
+      "path": "tests/test_organisation_operations.py",
+      "sha256": "f1b0e194c63aef6c69ffccb1c094786737fdc92eb6b6d216b5b0662e76cff199",
+      "size_bytes": 1976
+    },
+    {
+      "path": "tests/test_spek_guidance.py",
+      "sha256": "4605144e7934ab4107fba98f3ca40dcc1c5f2745dec2f66f630bc938187af2cd",
+      "size_bytes": 767
+    },
+    {
+      "path": "tests/test_structural_observer.py",
+      "sha256": "1d4b03083cf28ca9fa54693ed9db29e64d7036402e42802bc03703f748602390",
+      "size_bytes": 2727
     },
     {
       "path": "tests/test_upgrade_160.py",
@@ -4172,7 +4412,7 @@
     },
     {
       "path": "tests/test_usage_scope.py",
-      "sha256": "152b84919bb80a0de4bb7b2f3ef3f5175788eb8000c6dd48782edcde5fe8182a",
+      "sha256": "9d0eee5edd19a70d1afb215b7356f0b007081b658a7ab3dcb42fd0ad8c0c6bfa",
       "size_bytes": 6686
     },
     {
@@ -4182,7 +4422,7 @@
     },
     {
       "path": "tests/test_wiki.py",
-      "sha256": "dcb0ec3e8178638021225853af003a4c6a57c2b301b0f52755a202931bd00b86",
+      "sha256": "40551f575e107833e319e7350a512c215e52b860cbb89de5ba7613298f0b91db",
       "size_bytes": 3524
     },
     {
@@ -4192,48 +4432,48 @@
     },
     {
       "path": "use_cases.py",
-      "sha256": "1e4c0ecb14abb0b971a9dc1022d5d7a68ccde1a65e415af03470a25d451e95f5",
-      "size_bytes": 11104
+      "sha256": "4e9777f2b439cedfe32daf72dc8d765b9a8656c34e15a078a2c17a575e23ee2e",
+      "size_bytes": 11280
     },
     {
       "path": "wiki/Archetype-Catalog.md",
-      "sha256": "9124a9749449202b7ea4e08a7e3e805c39ad37ca5e8db89815b5a0436264f4e2",
-      "size_bytes": 13970
+      "sha256": "2add41ca2460527fe04eb752c072510ba575f53ed26df176b951f3cab0c7641c",
+      "size_bytes": 14035
     },
     {
       "path": "wiki/Architecture.md",
-      "sha256": "c07a149b890b2ff53326b5a281a2d477ac238aee8b64832f488cebb170c6588c",
-      "size_bytes": 3131
+      "sha256": "c0a6fe75e4acba2c21460866015ffb2d55dc7eadee59aece973de1d13b09a063",
+      "size_bytes": 3928
     },
     {
       "path": "wiki/CLI-Reference.md",
-      "sha256": "636aadd81c9f7b17e0e83fb75bd28ad2dc29506561e4d8fc7b4b6e2821fd802f",
-      "size_bytes": 2926
+      "sha256": "e6c887c68a85b6419766648da2f2bc2cbdec9a638c2d8f8fd449001675867b8f",
+      "size_bytes": 4333
     },
     {
       "path": "wiki/Composition-Recipes.md",
-      "sha256": "6febb3a2ec9ad4aabb4c292c508808c4985f28114ff244ee66dd01c21af62212",
-      "size_bytes": 4863
+      "sha256": "cfb25397559e7aae13e0619cac9e7fd89664f69eeb33a0204696d183bf2a6cef",
+      "size_bytes": 5667
     },
     {
       "path": "wiki/Data-Formats.md",
-      "sha256": "2ce4c6e51ad6697e27dbbd4b876bb30537d24dcbc73fd8a134fb53ef9a1cd438",
-      "size_bytes": 3011
+      "sha256": "056531f17be10d8a65aa6526cf363c73a540a3dbd74dd20f9263574855ee20ee",
+      "size_bytes": 3390
     },
     {
       "path": "wiki/Desktop-Launcher.md",
-      "sha256": "a061320e0ec946748a0c6c3e6ecad593000b9b25a5dbe28b370bca716d01c465",
-      "size_bytes": 1554
+      "sha256": "38443c4237de27af5f0ca505866b4ac32bc19804c758322507feefa8dea4b01e",
+      "size_bytes": 2056
     },
     {
       "path": "wiki/Developer-Ops.md",
-      "sha256": "4a7bd8c431f7d4fd1473b35d0afe569a3edf601f40e3dc2185e7f53728897232",
-      "size_bytes": 1804
+      "sha256": "a212053cae3ad15e74384abc9a9423199f7c99bd332f0c2fc0870e23507f7c91",
+      "size_bytes": 2567
     },
     {
       "path": "wiki/Ecosystem-Compatibility.md",
-      "sha256": "56219d15478ffcac19a5bd35da50e74a16361c3eebd73df302dd85ede5d3e7ee",
-      "size_bytes": 2521
+      "sha256": "35e1f5ccc2dd4d0e6d3a0a7f50189b11be59440c59a38dd73b5ccfc271e4aab1",
+      "size_bytes": 1894
     },
     {
       "path": "wiki/Extending-Arketype.md",
@@ -4242,53 +4482,88 @@
     },
     {
       "path": "wiki/FAQ.md",
-      "sha256": "7e31219b631e8e4bb49a977b90beb1a6ba10a1c7697933444858487972cba930",
-      "size_bytes": 2058
+      "sha256": "4383c6cbe354f9e69d61bba00f3d1690121f134366124a5c37c86fe0eb38eb22",
+      "size_bytes": 2736
     },
     {
       "path": "wiki/Framework-v11-and-diK.md",
-      "sha256": "1be9780b8fd52593111367c1835091ad581d79fe1be37bba93186740e37272ee",
-      "size_bytes": 2345
+      "sha256": "0a423e03febd36acdcb71a5f3a6caf6a497f5c4ea7ca3ae2f489ad96733203f0",
+      "size_bytes": 2533
     },
     {
       "path": "wiki/Getting-Started.md",
-      "sha256": "72140bd279a262d009b05696db789e615d25de391b1b3442f6d832a9bb7c1b9c",
-      "size_bytes": 3827
+      "sha256": "fefe60238f9b4872159192cde2fac5de102f8c69d6fe6081456a5e554b610755",
+      "size_bytes": 5035
     },
     {
       "path": "wiki/Glossary.md",
-      "sha256": "596d125255a52c860e900075c81f23c77029982084794e97a39c249ee38cde57",
-      "size_bytes": 1674
+      "sha256": "63f57b25d3c14acaae8dc0d05b652f866d7234e2cebc65a0e16729f39e8481da",
+      "size_bytes": 2556
     },
     {
       "path": "wiki/Home.md",
-      "sha256": "1517a956bb00175bed65c2dc7f2105b3b46195e50397fcb6819abf3a4cd7dc4f",
-      "size_bytes": 2931
+      "sha256": "0e099239ca4303d65b730f93772b28bdb6389db6bd2aee3ef855de78bc942299",
+      "size_bytes": 4307
+    },
+    {
+      "path": "wiki/Kristal-EkoH.md",
+      "sha256": "c9f135505336ce8555e567c8f6eb6327f4f38a0777f664621e1803fdb1a57dee",
+      "size_bytes": 2258
+    },
+    {
+      "path": "wiki/LattiK-Navigation.md",
+      "sha256": "0610f05abe0e6287191ee5c7ae956e06869d0e5332b6be114b51eaf1c3d2e12a",
+      "size_bytes": 3902
+    },
+    {
+      "path": "wiki/Organisation-Operations.md",
+      "sha256": "f9a272de8e88e10f4657deb850d186a0e55642f7482726f67b83de7bb9cf7087",
+      "size_bytes": 1058
     },
     {
       "path": "wiki/Publishing-the-Wiki.md",
-      "sha256": "6b2e9cce2f1700a02731a70435adcc590fe87d7bd54c5cbf0c8ff817caad4e20",
-      "size_bytes": 2065
+      "sha256": "2f14a2e0fa135e9d70edc20f63c1955eec8262b85efc8838316c70bd3e346a9d",
+      "size_bytes": 2131
     },
     {
       "path": "wiki/Security-and-Boundaries.md",
-      "sha256": "3a5e2649d6ef7e39e25d9c30008ab8140b9d6f2b76f203a0733b20194d71c011",
-      "size_bytes": 2454
+      "sha256": "1f639c09ad0f55972e5ccc10b61bce70f991a326188154a070ff99c96e3d320d",
+      "size_bytes": 3062
+    },
+    {
+      "path": "wiki/Semantic-Authoring-v11.md",
+      "sha256": "c1946765e1b3c1e71f6a1130ba2a2ce810958a277d93c23cbe54f21379232f00",
+      "size_bytes": 3325
+    },
+    {
+      "path": "wiki/Snapshot-Verification-2026-10-27.md",
+      "sha256": "7c1dd96fa5d2b1ce5f8268f815e5ee141bfe0036adcf7fe7d955457555e939b9",
+      "size_bytes": 3939
+    },
+    {
+      "path": "wiki/Update-Notes-v1-5.md",
+      "sha256": "7a65e6b28677572bcc336d32d1b0ce267d80b9c6c32798ba97fea9bfd9c6d634",
+      "size_bytes": 929
+    },
+    {
+      "path": "wiki/Update-Notes-v1-6.md",
+      "sha256": "8963abd2f97228fa03d73f7c050a4f4c33e0b3e4f3d6f90f5c0707e122f76437",
+      "size_bytes": 2232
     },
     {
       "path": "wiki/Use-Case-Profiles.md",
-      "sha256": "38c457ca23165dad0ebf04aa4740f396414fbeaf411d50ecca53e1f53d042fa8",
-      "size_bytes": 8660
+      "sha256": "e6859bc080e7d3a099d564355a14ccf9cd756c44d43138bf2e7f204790244942",
+      "size_bytes": 9751
     },
     {
       "path": "wiki/Use-Cases-and-Scope.md",
-      "sha256": "4187fec782425b678969877324715abd9467774f82cf145b477a2f895e365ea5",
-      "size_bytes": 2012
+      "sha256": "678f32302bff9652be6462c76eec88ca9a2045aa697083dcaac20c2495fba451",
+      "size_bytes": 2024
     },
     {
       "path": "wiki/Validation-and-Testing.md",
-      "sha256": "30c44c73ac86933600272a7cc0e5185666eea51a3a7a17b624a803046727b39c",
-      "size_bytes": 1846
+      "sha256": "ff40fd7fa7ba945e5c823c6efad4f9be9951cd99634c39b4e8b7f740b8c9d966",
+      "size_bytes": 3295
     },
     {
       "path": "wiki/Visual-Grammar.md",
@@ -4297,13 +4572,28 @@
     },
     {
       "path": "wiki/Working-with-Templates.md",
-      "sha256": "f706dcd692a8ce594f6185de1d79343658581bbb20d942898cd70f2aded12679",
-      "size_bytes": 2284
+      "sha256": "51abcd2fa5d7653795c106fa259cd25bb188a2a116e7bfa8935bf909132a8f81",
+      "size_bytes": 3111
     },
     {
       "path": "wiki/_Sidebar.md",
-      "sha256": "306e446d45c569dfef68a90bba561ad048c6df7237acdf0403f1be6b4cf85fe2",
-      "size_bytes": 773
+      "sha256": "ba0e0e7636c30dcd4e7dbf8a22d152aea490e41132ccfa26bcd37634a70d311e",
+      "size_bytes": 1260
+    },
+    {
+      "path": "wiki/assets/logo-k.svg",
+      "sha256": "6b02eaf8ab47803f58e8fd56c942c9438639c7a303fdb6a5ba4c5a3f9e137b28",
+      "size_bytes": 1578
+    },
+    {
+      "path": "wiki/diK-Catalog-Exchange-v11.md",
+      "sha256": "6c88084df1ca6e9902136fd8e013d6052798471b5bc3e7f579ece5745976da1f",
+      "size_bytes": 3491
+    },
+    {
+      "path": "wiki/diK-and-Dictionaries.md",
+      "sha256": "49124b1b94af2cde9e7db42e8c3965615dc72c9b3fdf3ce7592152d7d235f3dc",
+      "size_bytes": 3188
     }
   ],
   "format": "arketype.file-inventory/1.0-non-normatif",

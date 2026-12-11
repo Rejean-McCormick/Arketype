@@ -1,5 +1,9 @@
 # Kristal EkoH
 
+<!-- ekoh-local-20261210:begin -->
+**Complément du 10 décembre 2026 :** [passation FakePlant et frontière d’adoption](../../docs/22_KRISTAL_EKOH_FAKEPLANT_HANDOFF_2026-12-10.md). Le catalogue officiel conserve ses 28 langues ; la projection locale de Konnaxion est désormais limitée aux six langues de travail (de, en, es, fi, fr, it). Aucun changement de schéma candidat, d’admission, ni d’autorisation par instanciation.
+<!-- ekoh-local-20261210:end -->
+
 **Extension du 7 décembre 2026 :** le [contrat d’expérience 0.2](EXPERIENCE.md) devient la proposition de conception pour les nouvelles expériences, sans remplacer le format historique 0.1 décrit ci-dessous. Les nouveaux espaces vierges reçoivent les deux schémas candidats et le schéma d’aperçu. Aucun exemple synthétique n’est injecté dans le canon.
 
 Un espace personnel pour conserver et partager ses savoir-faire, leur origine et le niveau auquel on les exerce. Le nom de catalogue est « Kristal EkoH » et son identifiant Arketype est `kristal-ekoh` (PRF-24).

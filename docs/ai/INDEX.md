@@ -5,6 +5,10 @@
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — Arketype
 
+<!-- ekoh-local-20261210:begin -->
+**PRF-24, complément du 10 décembre :** [passation FakePlant](../22_KRISTAL_EKOH_FAKEPLANT_HANDOFF_2026-12-10.md). La cohorte et les résultats de découverte relèvent du consommateur Konnaxion. Ne pas promouvoir un candidat ni modifier les pins existants.
+<!-- ekoh-local-20261210:end -->
+
 <!-- kOA-multilingual-resume-20261128:begin -->
 ## Multilingual production — resume first (2026-11-28)
 
@@ -57,3 +61,13 @@ Read [`docs/18_LATTIK_NAVIGATION.md`](../18_LATTIK_NAVIGATION.md) for PRF-23 and
 Read [`contracts/kristal-ekoh/README.md`](../../contracts/kristal-ekoh/README.md), the [candidate schema](../../contracts/kristal-ekoh/portfolio.schema.json), the [Wiki source](../../wiki/Kristal-EkoH.md) and the [dated qualification](../20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md). Verify `inventaires/profils-usage.json`, `assemblages/kristal-ekoh.json` and `tests/test_kristal_ekoh.py`. Konnaxion owns the ESCO import and future scoped disclosure. A design or blank workspace confers no native admission or publication authority. Do not instantiate Savoir-Faire as a parallel registered profile.
 
 For the experience candidate 0.2, read [`EXPERIENCE.md`](../../contracts/kristal-ekoh/EXPERIENCE.md) and [`docs/21_KRISTAL_EKOH_EXPERIENCE_2026-12-07.md`](../21_KRISTAL_EKOH_EXPERIENCE_2026-12-07.md). No native admission is claimed.
+
+<!-- operations-documentary-20261211:begin -->
+## Organisation-operations — documentary design route (2026-12-11)
+
+Read [usage profiles and scopes](../12_USAGE_PROFILES_AND_SCOPES.md#organisation-and-operations--candidate-design-2026-12-11) and [extension rules](../06_ETENDRE_ARKETYPE.md) before working on the common Orgo/Konnaxion design. The candidate is not an admitted PRF, a canonical Kristal contract, or an operational recovery capability. Keep catalogue admission, synchronized generated views and qualification for the subsequent owner-reviewed design lot. Do not infer authority or alter PRF-24.
+<!-- operations-documentary-20261211:end -->
+
+## Organisation and Operations (PRF-25)
+
+Read [design contract](../../contracts/organisation-operations/README.md), the [usage registry](../../inventaires/profils-usage.json) and the [assembly](../../assemblages/organisation-operations.json). Read the existing structural consumption boundary in Integration Pack KU6-A. Preserve Framework/Kit pins, the 19 structural profiles, Manager authority and KristalDiag independence. No native recovery or Da’at dependency.

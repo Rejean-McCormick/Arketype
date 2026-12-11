@@ -2438,6 +2438,83 @@
           "to": "ekoh"
         }
       ]
+    },
+    {
+      "kind": "profile",
+      "slug": "organisation-operations",
+      "pattern": "hub",
+      "status": "illustration_non_canonique",
+      "caption": "One owner-scoped design: semantic context and recovery evidence remain distinct. No authority or cross-owner equivalence.",
+      "nodes": [
+        {
+          "id": "owner",
+          "label": "Owner scope",
+          "x": 330,
+          "y": 110
+        },
+        {
+          "id": "relations",
+          "label": "Actor roles",
+          "x": 125,
+          "y": 40
+        },
+        {
+          "id": "work",
+          "label": "Work or governance",
+          "x": 535,
+          "y": 40
+        },
+        {
+          "id": "process",
+          "label": "Procedures",
+          "x": 125,
+          "y": 110
+        },
+        {
+          "id": "events",
+          "label": "Events and states",
+          "x": 535,
+          "y": 110
+        },
+        {
+          "id": "semantic",
+          "label": "Semantic view",
+          "x": 125,
+          "y": 188
+        },
+        {
+          "id": "recovery",
+          "label": "Recovery evidence",
+          "x": 535,
+          "y": 188
+        }
+      ],
+      "edges": [
+        {
+          "from": "owner",
+          "to": "relations"
+        },
+        {
+          "from": "owner",
+          "to": "work"
+        },
+        {
+          "from": "owner",
+          "to": "process"
+        },
+        {
+          "from": "owner",
+          "to": "events"
+        },
+        {
+          "from": "owner",
+          "to": "semantic"
+        },
+        {
+          "from": "owner",
+          "to": "recovery"
+        }
+      ]
     }
   ],
   "language": "en"

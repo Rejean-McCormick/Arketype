@@ -49,3 +49,35 @@ PRF-23 `navigation-cristalline` is a cross-domain profile for recursively refere
 ## Kristal EkoH
 
 PRF-24 `kristal-ekoh` is a design-only personal experience portfolio using `dossier-suivi`. The [experience candidate 0.2](../contracts/kristal-ekoh/EXPERIENCE.md) preserves separate task assertions, professional references, native-shaped valuations and an explicitly non-authorizing excerpt preview. See [candidate contract](../contracts/kristal-ekoh/README.md). It does not introduce a structural archetype, canonical skill assertions, admission or sharing authority.
+
+<!-- operations-documentary-20261211:begin -->
+## Organisation and operations — candidate design (2026-12-11)
+
+**Documentary target under review; not a registered usage profile or implemented capability.** The working slug `organisation-operations` is descriptive until the owner adopts a profile identifier. The common use is preservation and interpretation of organizational knowledge, governance and operational work. Orgo and Konnaxion are independent variants; neither inherits the other's domain, identifiers, access or execution authority.
+
+| Dimension | Candidate scope |
+|---|---|
+| Structure | Primary `composition-hybride`; supporting `modele-multiplexe`, `dossier-suivi`, `procedure-protocole`, `registre-evenementiel`, `etat-systemes` |
+| Usage | Preserve authorized organizational context, decisions, work, procedures and historical evidence; reference a verified recovery artifact only if supported by the adopted contract |
+| Domain | Operational coordination (Orgo); civic/community governance (Konnaxion); do not identify their entities by lexical similarity |
+| Integration | Owner export, adopted Kristal build/validation and explicit artifact references; no direct database access from Arketype |
+| Authority/data | Independent owner, instance and scope; tenant isolation; exact Universe/World/Release provenance where applicable; private by default for recovery |
+
+Orgo Cases, Tasks, Signals, workflows and durable processes are not Konnaxion consultations, contributions or decisions. A semantic projection is not a complete recovery backup. Recovery remains an owner-authorized operation, with an independently verified consistency point, schema/application versions, integrity, retention and access policy. A common design does not imply a shared database or shared Kristal instance. PRF-24 EkoH remains independent; the profile must not permit cloning private non-clonable rows or disclosure of personal evidence.
+
+Coverage questions (all `not_evaluated`): model and relation coverage; provenance; completeness of a separately declared recovery artifact; isolation; applicable native contract versions; restore in a disposable target; replay/side-effect safety; privacy and retention. Recognition by path cannot establish these properties.
+
+Before catalog admission, reconcile existing profiles and assemblies, choose the identifier, define bounded coverage questions and update the source JSON, design-only assembly, situated diagrams, contracts, offline HTML, PDF, Wiki and tests together as required by AGENTS.md. No new structural ARK is justified unless a structural gap is proven. Preserve existing templates, Kit pins, state references and semantic identifiers. No native contract or generated catalogue is changed by this documentary entry.
+<!-- operations-documentary-20261211:end -->
+
+<!-- operations-documentary-04-20261211:begin -->
+## Organisation-operations — design decisions for owner review (lot 04)
+
+Retain the candidate slug `organisation-operations` and primary `composition-hybride` with the five supporting shapes in the preceding section. A shared usage profile means a shared design vocabulary, not a shared state or permission. Keep the Orgo and Konnaxion variants independent, including owner, scope, state identity, access and retention. Semantic coverage and recovery coverage are separate questions; a recovery payload is not an assertion collection. PRF-24 and non-clonable private data are excluded from automatic transfer. No new structural archetype, PRF identifier, semantic identity, assembly registration or generated catalogue entry is adopted here. Admission requires the complete synchronized design lot under AGENTS.md.
+
+The target is a protected, self-contained recovery package containing all authorized payload dependencies plus a separately interpretable semantic projection. A reference-only representation is explicitly partial unless the referenced bytes and availability are independently verified. Native v9 logical artifact/materialization support is a candidate, not a claim about the owners' v6/v7 adoption. No profile implies execution, access, restore or activation. Local owner conservation must not depend on Da’at; the existing external integration routes remain separate and unchanged. Exact contract/version, logical commitment, reconstruction and confidentiality proof are required before executable adoption.
+<!-- operations-documentary-04-20261211:end -->
+
+## PRF-25 — Organisation and Operations (synchronized descriptive profile)
+
+See [design contract](../contracts/organisation-operations/README.md), [assembly](../assemblages/organisation-operations.json) and [Wiki source](../wiki/Organisation-Operations.md). This is admission to the design catalogue only, conditional on synchronized publication of the local catalogue files; no native contract or recovery capability. The prior candidate notes remain the design history. The structural contract and 19 ARK entries remain unchanged.

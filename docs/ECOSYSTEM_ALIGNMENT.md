@@ -60,3 +60,7 @@ The built-in Developer Ops command `compat` accepts optional `--framework`, `--k
 A complete Manager runtime checkout, exact approved Framework commit pin, signed C1/C2 gate interoperability, C3 `kristals/index.json`, and a qualifying hosted read surface are separate cross-repository work. Arketype cannot declare them complete from local metadata, and a GitHub repository listing would not prove them.
 
 **Non-equivalences:** Logical Commitment ≠ blob digest; State Commitment ≠ Git SHA; build ≠ qualification; sync ≠ immutable publication ≠ activation; read surface ≠ canonical state; reference ≠ ownership.
+
+## Organisation-operations descriptive extension (2026-12-11)
+
+PRF-25 uses existing `composition-hybride`. The Integration Pack KU6-A consumes the unchanged 19-entry `contracts/structural-profiles.json`, not the PRF usage registry. A declared ARK hint remains noncanonical. Do not pass PRF-25 as an ARK or extend a reader by guessing its semantic type. Framework and Authoring Kit pins, Manager registry/archives and KristalDiag evidence remain independent. See [design contract](../contracts/organisation-operations/README.md). No runtime change or qualified recovery.

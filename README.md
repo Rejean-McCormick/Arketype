@@ -17,9 +17,9 @@ Arketype helps you explore, compare, and instantiate different structural forms 
 | --- | ---: | --- |
 | Archetypes | **19** | Distinct structural starting points |
 | Neutral workspaces | **19** | Empty local templates with separate `state_ref` identities |
-| Composition recipes | **26** | Design-only ways to combine forms while preserving boundaries |
-| Use-case profiles | **24** | Concrete scenarios such as troubleshooting, taxonomy and employee follow-up |
-| Situated diagrams | **43** | Labeled illustrations, one per archetype and use-case profile |
+| Composition recipes | **27** | Design-only ways to combine forms while preserving boundaries |
+| Use-case profiles | **25** | Concrete scenarios such as troubleshooting, taxonomy and employee follow-up |
+| Situated diagrams | **44** | Labeled illustrations, one per archetype and use-case profile |
 | Visual patterns | **10** | A shared vocabulary: tree, network, matrix, timeline, casefile and others |
 
 > **LattiK extension (2026-11-30):** [Overlay installation and current validation](docs/19_LATTIK_UPGRADE_VALIDATION.md). PRF-23 is included; ARK-20 remains a proposal.
@@ -96,7 +96,7 @@ The same foundation also supports UCKK-style federations, multi-use Ekole knowle
 
 ## New in 1.4.0: from structure to use-case and scope
 
-The **19 original structural archetypes remain intact**. Use-case profiles now specify five independent design dimensions: structural composition, usage family, domain, integration targets and authority/data boundaries. There are **24 use-case profiles**, **26 noncanonical assembly recipes**, and **43 diagrams**. The new profiles cover UCKK federation and Moodle export design, attributed traditions, contextual social organizations, mathematical proof landmarks/research, school/medical/civic casefiles, vehicle diagnosis, police/hospital operations, MediKristal knowledge orchestration, Québec education mapping, Ekole-style reuse, testimony, LattiK navigation and the Kristal EkoH personal skills portfolio.
+The **19 original structural archetypes remain intact**. Use-case profiles now specify five independent design dimensions: structural composition, usage family, domain, integration targets and authority/data boundaries. There are **25 use-case profiles**, **27 noncanonical assembly recipes**, and **44 diagrams**. The new profiles cover UCKK federation and Moodle export design, attributed traditions, contextual social organizations, mathematical proof landmarks/research, school/medical/civic casefiles, vehicle diagnosis, police/hospital operations, MediKristal knowledge orchestration, Québec education mapping, Ekole-style reuse, testimony, LattiK navigation and the Kristal EkoH personal skills portfolio.
 
 `arketype.py` now supports read-only local profile recognition and generation of a **noncanonical scope guidance** JSON. These are *suggestions*; neither scanning nor a matching filename proves content coverage, scientific validity or readiness. For multi-project archives, use `--focus` to avoid cross-project matches.
 
@@ -163,10 +163,14 @@ See [the English functional handoff and qualification limits](docs/17_BRANCH02_E
 
 PRF-24 `kristal-ekoh` is the single registered personal experience profile, based on `dossier-suivi`. The [experience candidate 0.2](contracts/kristal-ekoh/EXPERIENCE.md) adds contextual roles, tasks, source citations and typed valuations while preserving the historical portfolio 0.1 unchanged. The Savoir-Faire draft is an alternative design, not a second registered profile. See the [candidate contract](contracts/kristal-ekoh/README.md), [schema](contracts/kristal-ekoh/portfolio.schema.json) and [Wiki source](wiki/Kristal-EkoH.md).
 
-The catalogue now has 19 structural archetypes, 24 usage profiles, 26 design-only recipes and 43 situated diagrams. The declared 1.6.0 release baseline and historical Kit pins are unchanged. The HTML catalogue includes PRF-24; the historical printable PDF has not been regenerated. Konnaxion owns the ESCO catalogue and the future admission/discovery service. Creating a workspace does not establish admission, evidence validity or disclosure rights.
+At the PRF-24 extension date, the catalogue had 19 structural archetypes, 24 usage profiles, 26 design-only recipes and 43 situated diagrams. The declared 1.6.0 release baseline and historical Kit pins are unchanged. The HTML catalogue includes PRF-24; the historical printable PDF has not been regenerated. Konnaxion owns the ESCO catalogue and the future admission/discovery service. Creating a workspace does not establish admission, evidence validity or disclosure rights.
 
 On 2026-12-06 the operator reported a successful focused PRF-24 test (1/1) and profile listing on Windows after the lot 01 patch, subsequently pushed as `6756b8f`. See [dated qualification and limits](docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md). This is not a full release qualification.
 
 ## LattiK extension — 2026-11-30
 
 PRF-23 `navigation-cristalline` is available in the profile catalogue, CLI and design-only recipes. The 19 original archetypes are unchanged. ARK-20 is a structural proposal only. See [LattiK design and qualification](docs/18_LATTIK_NAVIGATION.md). The declared baseline remains 1.6.0; this extension is not a fully qualified release.
+
+## Organisation and Operations — PRF-25
+
+[Design contract](contracts/organisation-operations/README.md) and [Wiki source](wiki/Organisation-Operations.md). 19 ARK structures remain unchanged; 25 profiles, 27 recipes, 44 diagrams. Design-only, no native restore capability or release qualification.
