@@ -1,5 +1,7 @@
 # Kristal EkoH
 
+**Lot 02 (2026-12-11) :** le mode explicite `create-ekoh-native` crée une capsule vierge native v9 compacte et non liée. [Contrat, commande et limites](../docs/23_KRISTAL_EKOH_NATIVE_BLANK_2026-12-11.md). Les espaces historiques restent inchangés.
+
 <!-- ekoh-local-20261210:begin -->
 **10 December 2026 host follow-up:** [FakePlant and adoption boundary](../docs/22_KRISTAL_EKOH_FAKEPLANT_HANDOFF_2026-12-10.md). The source distribution remains complete (28 languages), while the qualified Konnaxion operational projection is six-language SQLite. No full catalogue in personal workspaces, native admission or automatic access.
 <!-- ekoh-local-20261210:end -->

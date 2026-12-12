@@ -466,6 +466,14 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument('--authoring', choices=['legacy','v11'], default='legacy', help='v11: new blank Kit 4 draft workspace + KQ/KP readiness guidance; does NOT mint IDs or enable strict v11')
         p.add_argument('--external-kit',help='Explicit external Kit 4.0.0-draft.4 for v11; requires --framework; never rewrites historical templates')
         p.add_argument('--framework',help='Local Framework 11.0.0-draft.4 source; all 13 exact Kit pin digests must match')
+    en = commands.add_parser('create-ekoh-native',help='Create compact PRF-24 native v9 blank capsule; no admission')
+    en.add_argument('--slug',required=True)
+    en.add_argument('--title',required=True)
+    en.add_argument('--parent',required=True)
+    en.add_argument('--external-kit',required=True)
+    en.add_argument('--framework',required=True)
+    en.add_argument('--node',default='node')
+    en.add_argument('--dry-run',action='store_true')
     s = commands.add_parser('semantic-status',help='Read-only v11 readiness from local workspace metadata; never claims domain qualification')
     s.add_argument('--path',required=True)
     s = commands.add_parser('dik-coverage',help='Run the explicitly selected local diK CLI in read-only coverage mode')
@@ -506,6 +514,12 @@ def main(argv: list[str] | None = None) -> int:
                 dest.write_text(text,encoding='utf-8')
                 print(str(dest))
             else:print(text,end='')
+        elif args.command=='create-ekoh-native':
+            from arketype_ekoh_native import create_blank
+            result=create_blank(args.slug,args.title,args.parent,kit=args.external_kit,
+                                framework=args.framework,node=args.node,dry_run=args.dry_run)
+            print(json.dumps(result,ensure_ascii=False,indent=2) if isinstance(result,dict)
+                  else 'Compact native EkoH capsule created: '+str(result))
         elif args.command=='semantic-status':
             from arketype_semantic import semantic_status
             print(json.dumps(semantic_status(Path(args.path)),ensure_ascii=False,indent=2))

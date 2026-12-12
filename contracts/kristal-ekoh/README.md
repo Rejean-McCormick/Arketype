@@ -1,5 +1,7 @@
 # Kristal EkoH
 
+**Lot 02 (2026-12-11) :** le mode explicite `create-ekoh-native` crée une capsule vierge native v9 compacte et non liée. [Contrat, commande et limites](../../docs/23_KRISTAL_EKOH_NATIVE_BLANK_2026-12-11.md). Les espaces historiques restent inchangés.
+
 <!-- ekoh-local-20261210:begin -->
 **Complément du 10 décembre 2026 :** [passation FakePlant et frontière d’adoption](../../docs/22_KRISTAL_EKOH_FAKEPLANT_HANDOFF_2026-12-10.md). Le catalogue officiel conserve ses 28 langues ; la projection locale de Konnaxion est désormais limitée aux six langues de travail (de, en, es, fi, fr, it). Aucun changement de schéma candidat, d’admission, ni d’autorisation par instanciation.
 <!-- ekoh-local-20261210:end -->
