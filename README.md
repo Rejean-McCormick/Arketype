@@ -174,3 +174,7 @@ PRF-23 `navigation-cristalline` is available in the profile catalogue, CLI and d
 ## Organisation and Operations — PRF-25
 
 [Design contract](contracts/organisation-operations/README.md) and [Wiki source](wiki/Organisation-Operations.md). 19 ARK structures remain unchanged; 25 profiles, 27 recipes, 44 diagrams. Design-only, no native restore capability or release qualification.
+
+
+<!-- ekoh-cloture-20261215 -->
+- [EkoH/FakePlant — état de qualification du 15 décembre 2026](docs/24_KRISTAL_EKOH_CLOTURE_2026-12-15.md)
