@@ -50,3 +50,11 @@ La description ci-dessous est rattachée au `README.md` du snapshot; vérifier l
 ## Compatibilité Framework
 
 S’il y a une dépendance Kristal, lire la révision du Framework et le profil **effectivement adoptés** par ce dépôt. Les nouvelles conventions v11 (identités sémantiques, dictionnaires séparés, provenance) servent de référence lorsque compatibles; **ne pas bloquer** la navigation IA ni imposer la migration de données historiques pour cette seule raison.
+
+
+<!-- kristal-operations-local-closure-20261217:begin -->
+## Kristal Operations — clôture locale du 17 décembre 2026
+
+- [PRF-25 : complément de preuve locale](../PRF25_OPERATIONS_LOCAL_CLOSURE_20261217.md).
+- Lot 14 R3 : qualification locale réussie et adoptée; production bloquée. Lire la preuve datée et ses limites avant toute opération. Pas de transfert automatique du PASS à une autre révision.
+<!-- kristal-operations-local-closure-20261217:end -->

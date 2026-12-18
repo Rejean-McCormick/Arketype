@@ -1,0 +1,12 @@
+# PRF-25 — Organisation Operations : qualification locale constatée
+
+Date de preuve : **17 décembre 2026**. Cette note additive constitue un complément d'état daté, non une modification de contrat, ni une autorisation de production. Les documents de référence historiques, verrouillés par les pilotes, restent inchangés. Le ZIP de preuve est conservé sous `C:\mycode\kOA_Digital_Ecosystem\Kristal_Konnaxion-Orgo_Operations\Kristal_Operations_Lot14_Result_c52049251d29.zip` (SHA-256 `1a854a6e67320cb5417cc2234ac6a97c6693555ed2f884b3e893eb55e9b7a018`).
+
+Cette note complète [ECOSYSTEM_ALIGNMENT.md](ECOSYSTEM_ALIGNMENT.md), [12_USAGE_PROFILES_AND_SCOPES.md](12_USAGE_PROFILES_AND_SCOPES.md) et [le contrat Organisation Operations](../contracts/organisation-operations/README.md). Le profil reste descriptif; ni le contrat ni les sources de design, identifiants, vocabulaire, Wiki et vues générées ne sont modifiés. Aucun nouveau profil, admission normative ou permission ne découle de ce résultat.
+
+- Lot 14 R3 : Orgo R3 (57/57 contrôles natifs) et Konnaxion R2 (13/13) délégués par Koali (12/12 contrôles globaux et 117 tests réussis, 4 skips historiques). Deux archives Kristal v9 matérialisées, contrôlées 15/15 chacune par V9-Materializer, importées et reconstruites avec égalité vérifiée. Relecture authentifiée depuis une invocation fraîche.
+- Orgo qualifie une fixture PostgreSQL de 79 tables métier + historique Prisma, drainage et fencing indépendant, cible restaurée fermée. Konnaxion qualifie un Backup Set synthétique de cinq membres avec native PostgreSQL et médias. Koali supervise les propriétaires et n'acquiert aucun droit de bascule.
+- La conservation authentifiée locale de ces octets ne prouve ni sémantique complète, ni sûreté globale de l'état, ni confidentialité de données réelles ou validité permanente de l'autorité. Garde physique du témoin et clés, stockage résilient, réconciliation réelle et activation production hors qualification.
+- Les contrats v9/v11 et rôles Kit/Manager/Diag demeurent tels quels; pas de promotion automatique de la version d'un contrat. Da'at n'est pas dans ce périmètre.
+
+Les références propriétaires relatives aux procédures sont les notes Orgo, Capsule Manager et Koali dans leurs dépôts, listées dans `C:\mycode\kOA_Digital_Ecosystem\Kristal_Konnaxion-Orgo_Operations\CLOTURE_LOCALE_20261217.md`. Les anciennes formulations « candidate » sont à lire avec cette preuve datée, pas à remplacer par une qualification universelle.
